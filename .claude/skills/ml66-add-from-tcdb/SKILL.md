@@ -72,6 +72,7 @@ Use this skill to fetch card metadata from a `tcdb.com/ViewCard.cfm/...` URL and
 **Card `id`** — `"ml-" + effective_set_key + "-" + base_number.toLowerCase()`
 - If card is in a subset: use the subset `set_key` (e.g. `"ml-2002-03-topps-coast-to-coast-cc1"`)
 - If card is a base card: use the parent `set_key` (e.g. `"ml-2002-03-topps-2"`)
+- Rare: if the same card number exists in several physical variations (e.g. different back holograms on 1990-91 to 1992-93 Upper Deck), each variation is its own entry with a `card_variation` slug, and the id ends with `-{card_variation}` (e.g. `"ml-1990-91-upper-deck-59-hologram-1990-hockey"`). If the target number already has `card_variation` entries, ask which variation instead of creating a bare-number id.
 
 **`set_tcdb_href`** for a new parent set entry — construct from parent SID:
 `"https://www.tcdb.com/ViewSet.cfm/sid/{parentSID}/"` + slug of full set name

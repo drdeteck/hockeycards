@@ -567,8 +567,9 @@
       "set_tcdb_href": "",
       "cards": [
         {
-          "id": "ml-1990-91-upper-deck-144",
+          "id": "ml-1990-91-upper-deck-144-hologram-1990-hockey",
           "base_number": "144",
+          "card_variation": "hologram-1990-hockey",
           "orientation_front": "portrait",
           "orientation_back": "portrait",
           "image_front": "img/cards/ML66/1990-91-Upper-Deck-144-Mario-LemieuxFr.jpg",
@@ -578,19 +579,93 @@
           "inCollection": true
         },
         {
-          "id": "ml-1990-91-upper-deck-305",
+          "id": "ml-1990-91-upper-deck-144-hologram-1990-comic",
+          "base_number": "144",
+          "card_variation": "hologram-1990-comic",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-144-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-144-Mario-LemieuxBk.jpg",
+          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1990-91-Upper-Deck-144-Mario-Lemieux",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-upper-deck-144-hologram-1991-text",
+          "base_number": "144",
+          "card_variation": "hologram-1991-text",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-144-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-144-Mario-LemieuxBk.jpg",
+          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1990-91-Upper-Deck-144-Mario-Lemieux",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-upper-deck-144-hologram-1990-baseball",
+          "base_number": "144",
+          "card_variation": "hologram-1990-baseball",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-144-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-144-Mario-LemieuxBk.jpg",
+          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1990-91-Upper-Deck-144-Mario-Lemieux",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-upper-deck-305-hologram-1990-hockey",
           "base_number": "305",
+          "card_variation": "hologram-1990-hockey",
           "orientation_front": "portrait",
           "orientation_back": "portrait",
           "image_front": "img/cards/ML66/1990-91-Upper-Deck-305-Mario-LemieuxFr.jpg",
           "image_back": "img/cards/ML66/1990-91-Upper-Deck-305-Mario-LemieuxBk.jpg",
           "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1990-91-Upper-Deck-305-Mario-Lemieux",
           "team": "Pittsburgh Penguins",
-          "inCollection": true
+          "inCollection": false
         },
         {
-          "id": "ml-1990-91-upper-deck-59",
+          "id": "ml-1990-91-upper-deck-305-hologram-1990-comic",
+          "base_number": "305",
+          "card_variation": "hologram-1990-comic",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-305-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-305-Mario-LemieuxBk.jpg",
+          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1990-91-Upper-Deck-305-Mario-Lemieux",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-upper-deck-305-hologram-1991-text",
+          "base_number": "305",
+          "card_variation": "hologram-1991-text",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-305-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-305-Mario-LemieuxBk.jpg",
+          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1990-91-Upper-Deck-305-Mario-Lemieux",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-upper-deck-305-hologram-1990-baseball",
+          "base_number": "305",
+          "card_variation": "hologram-1990-baseball",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-305-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-305-Mario-LemieuxBk.jpg",
+          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1990-91-Upper-Deck-305-Mario-Lemieux",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-upper-deck-59-hologram-1990-hockey",
           "base_number": "59",
+          "card_variation": "hologram-1990-hockey",
           "orientation_front": "portrait",
           "orientation_back": "portrait",
           "image_front": "img/cards/ML66/1990-91-Upper-Deck-59-Lemieux's-Scoring-StreakFr.jpg",
@@ -598,6 +673,42 @@
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
           "inCollection": true
+        },
+        {
+          "id": "ml-1990-91-upper-deck-59-hologram-1990-comic",
+          "base_number": "59",
+          "card_variation": "hologram-1990-comic",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-59-Lemieux's-Scoring-StreakFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-59-Lemieux's-Scoring-StreakBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-upper-deck-59-hologram-1991-text",
+          "base_number": "59",
+          "card_variation": "hologram-1991-text",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-59-Lemieux's-Scoring-StreakFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-59-Lemieux's-Scoring-StreakBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-upper-deck-59-hologram-1990-baseball",
+          "base_number": "59",
+          "card_variation": "hologram-1990-baseball",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-59-Lemieux's-Scoring-StreakFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-59-Lemieux's-Scoring-StreakBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
         }
       ]
     },
@@ -612,8 +723,33 @@
       "set_tcdb_href": "",
       "cards": [
         {
-          "id": "ml-1990-91-ud-french-144",
+          "id": "ml-1990-91-ud-french-144-hologram-1990-hockey",
           "base_number": "144",
+          "card_variation": "hologram-1990-hockey",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-French-144-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-French-144-Mario-LemieuxBk.jpg",
+          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1990-91-Upper-Deck-French-144-Mario-Lemieux",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-ud-french-144-hologram-1990-comic",
+          "base_number": "144",
+          "card_variation": "hologram-1990-comic",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-French-144-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-French-144-Mario-LemieuxBk.jpg",
+          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1990-91-Upper-Deck-French-144-Mario-Lemieux",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-ud-french-144-hologram-1991-text",
+          "base_number": "144",
+          "card_variation": "hologram-1991-text",
           "orientation_front": "portrait",
           "orientation_back": "portrait",
           "image_front": "img/cards/ML66/1990-91-Upper-Deck-French-144-Mario-LemieuxFr.jpg",
@@ -623,8 +759,21 @@
           "inCollection": true
         },
         {
-          "id": "ml-1990-91-ud-french-59",
+          "id": "ml-1990-91-ud-french-144-hologram-1990-baseball",
+          "base_number": "144",
+          "card_variation": "hologram-1990-baseball",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-French-144-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-French-144-Mario-LemieuxBk.jpg",
+          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1990-91-Upper-Deck-French-144-Mario-Lemieux",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-ud-french-59-hologram-1990-hockey",
           "base_number": "59",
+          "card_variation": "hologram-1990-hockey",
           "orientation_front": "portrait",
           "orientation_back": "portrait",
           "image_front": "img/cards/ML66/1990-91-Upper-Deck-French-59-Lemieux-103-Points-en-46-PartiesFr.jpg",
@@ -634,8 +783,45 @@
           "inCollection": true
         },
         {
-          "id": "ml-1990-91-ud-french-305",
+          "id": "ml-1990-91-ud-french-59-hologram-1990-comic",
+          "base_number": "59",
+          "card_variation": "hologram-1990-comic",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-French-59-Lemieux-103-Points-en-46-PartiesFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-French-59-Lemieux-103-Points-en-46-PartiesBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-ud-french-59-hologram-1991-text",
+          "base_number": "59",
+          "card_variation": "hologram-1991-text",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-French-59-Lemieux-103-Points-en-46-PartiesFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-French-59-Lemieux-103-Points-en-46-PartiesBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-ud-french-59-hologram-1990-baseball",
+          "base_number": "59",
+          "card_variation": "hologram-1990-baseball",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-French-59-Lemieux-103-Points-en-46-PartiesFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-French-59-Lemieux-103-Points-en-46-PartiesBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-ud-french-305-hologram-1990-hockey",
           "base_number": "305",
+          "card_variation": "hologram-1990-hockey",
           "orientation_front": "portrait",
           "orientation_back": "portrait",
           "image_front": "img/cards/ML66/1990-91-Upper-Deck-French-305-Mario-LemieuxFr.jpg",
@@ -643,6 +829,42 @@
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
           "inCollection": true
+        },
+        {
+          "id": "ml-1990-91-ud-french-305-hologram-1990-comic",
+          "base_number": "305",
+          "card_variation": "hologram-1990-comic",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-French-305-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-French-305-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-ud-french-305-hologram-1991-text",
+          "base_number": "305",
+          "card_variation": "hologram-1991-text",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-French-305-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-French-305-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1990-91-ud-french-305-hologram-1990-baseball",
+          "base_number": "305",
+          "card_variation": "hologram-1990-baseball",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1990-91-Upper-Deck-French-305-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1990-91-Upper-Deck-French-305-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
         }
       ]
     },
@@ -1082,7 +1304,7 @@
           "image_back": "img/cards/ML66/1991-92-Pro-Set-Platinum-144-Pittsburgh-PenguinsBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "variation": "Team",
+          "variant_note": "Team",
           "inCollection": true,
           "price": 1.86
         }
@@ -1416,8 +1638,9 @@
       "set_tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/4896/cid/11277860/1991-92-Upper-Deck-156-Mario-Lemieux",
       "cards": [
         {
-          "id": "ml-1991-92-upper-deck-45",
+          "id": "ml-1991-92-upper-deck-45-hologram-1991-text",
           "base_number": "45",
+          "card_variation": "hologram-1991-text",
           "variant_note": "w/ Wayne Gretzky / Brett Hull",
           "orientation_front": "landscape",
           "orientation_back": "landscape",
@@ -1428,8 +1651,21 @@
           "price": 0.99
         },
         {
-          "id": "ml-1991-92-upper-deck-47",
+          "id": "ml-1991-92-upper-deck-45-hologram-1992-diamond",
+          "base_number": "45",
+          "card_variation": "hologram-1992-diamond",
+          "variant_note": "w/ Wayne Gretzky / Brett Hull",
+          "orientation_front": "landscape",
+          "orientation_back": "landscape",
+          "image_front": "img/cards/ML66/1991-92-Upper-Deck-45-Mario-Lemieux-Wayne-Gretzky-Brett-HullFr.jpg",
+          "image_back": "img/cards/ML66/1991-92-Upper-Deck-45-Mario-Lemieux-Wayne-Gretzky-Brett-HullBk.jpg",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1991-92-upper-deck-47-hologram-1991-text",
           "base_number": "47",
+          "card_variation": "hologram-1991-text",
           "variant_note": "White House Welcome (Mario Lemieux / George Bush)",
           "orientation_front": "landscape",
           "orientation_back": "landscape",
@@ -1441,8 +1677,22 @@
           "price": 2
         },
         {
-          "id": "ml-1991-92-upper-deck-156",
+          "id": "ml-1991-92-upper-deck-47-hologram-1992-diamond",
+          "base_number": "47",
+          "card_variation": "hologram-1992-diamond",
+          "variant_note": "White House Welcome (Mario Lemieux / George Bush)",
+          "orientation_front": "landscape",
+          "orientation_back": "landscape",
+          "image_front": "img/cards/ML66/1991-92-Upper-Deck-47-White-House-Welcome-(Mario-Lemieux--George-Bush)Fr.jpg",
+          "image_back": "img/cards/ML66/1991-92-Upper-Deck-47-White-House-Welcome-(Mario-Lemieux--George-Bush)Bk.jpg",
+          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1991-92-Upper-Deck-47-White-House-Welcome-(Mario-Lemieux--George-Bush)",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1991-92-upper-deck-156-hologram-1991-text",
           "base_number": "156",
+          "card_variation": "hologram-1991-text",
           "orientation_front": "portrait",
           "orientation_back": "portrait",
           "image_front": "img/cards/ML66/1991-92-Upper-Deck-156-Mario-LemieuxFr.jpg",
@@ -1453,8 +1703,21 @@
           "price": 1.15
         },
         {
-          "id": "ml-1991-92-upper-deck-611",
+          "id": "ml-1991-92-upper-deck-156-hologram-1992-diamond",
+          "base_number": "156",
+          "card_variation": "hologram-1992-diamond",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1991-92-Upper-Deck-156-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1991-92-Upper-Deck-156-Mario-LemieuxBk.jpg",
+          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/4896/cid/11277860/1991-92-Upper-Deck-156-Mario-Lemieux",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1991-92-upper-deck-611-hologram-1992-diamond",
           "base_number": "611",
+          "card_variation": "hologram-1992-diamond",
           "orientation_front": "portrait",
           "orientation_back": "portrait",
           "image_front": "img/cards/ML66/1991-92-Upper-Deck-611-Mario-LemieuxFr.jpg",
@@ -1497,8 +1760,9 @@
       "set_tcdb_href": "",
       "cards": [
         {
-          "id": "ml-1991-92-ud-french-45",
+          "id": "ml-1991-92-ud-french-45-hologram-1991-text",
           "base_number": "45",
+          "card_variation": "hologram-1991-text",
           "variant_note": "w/ Wayne Gretzky / Brett Hull",
           "orientation_front": "landscape",
           "orientation_back": "landscape",
@@ -1509,8 +1773,21 @@
           "price": 2
         },
         {
-          "id": "ml-1991-92-ud-french-47",
+          "id": "ml-1991-92-ud-french-45-hologram-1992-diamond",
+          "base_number": "45",
+          "card_variation": "hologram-1992-diamond",
+          "variant_note": "w/ Wayne Gretzky / Brett Hull",
+          "orientation_front": "landscape",
+          "orientation_back": "landscape",
+          "image_front": "img/cards/ML66/1991-92-Upper-Deck-French-45-Mario-Lemieux-Wayne-Gretzky-Brett-HullFr.jpg",
+          "image_back": "img/cards/ML66/1991-92-Upper-Deck-French-45-Mario-Lemieux-Wayne-Gretzky-Brett-HullBk.jpg",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1991-92-ud-french-47-hologram-1991-text",
           "base_number": "47",
+          "card_variation": "hologram-1991-text",
           "variant_note": "A La Maison Blanche (Mario Lemieux / George Bush)",
           "orientation_front": "landscape",
           "orientation_back": "landscape",
@@ -1521,8 +1798,21 @@
           "price": 1.3
         },
         {
-          "id": "ml-1991-92-ud-french-156",
+          "id": "ml-1991-92-ud-french-47-hologram-1992-diamond",
+          "base_number": "47",
+          "card_variation": "hologram-1992-diamond",
+          "variant_note": "A La Maison Blanche (Mario Lemieux / George Bush)",
+          "orientation_front": "landscape",
+          "orientation_back": "landscape",
+          "image_front": "img/cards/ML66/1991-92-Upper-Deck-French-47-A-La-Maison-Blanche-(Mario-Lemieux--George-Bush)Fr.jpg",
+          "image_back": "img/cards/ML66/1991-92-Upper-Deck-French-47-A-La-Maison-Blanche-(Mario-Lemieux--George-Bush)Bk.jpg",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1991-92-ud-french-156-hologram-1991-text",
           "base_number": "156",
+          "card_variation": "hologram-1991-text",
           "orientation_front": "portrait",
           "orientation_back": "portrait",
           "image_front": "img/cards/ML66/1991-92-Upper-Deck-French-156-Mario-LemieuxFr.jpg",
@@ -1531,8 +1821,20 @@
           "inCollection": true
         },
         {
-          "id": "ml-1991-92-ud-french-611",
+          "id": "ml-1991-92-ud-french-156-hologram-1992-diamond",
+          "base_number": "156",
+          "card_variation": "hologram-1992-diamond",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1991-92-Upper-Deck-French-156-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1991-92-Upper-Deck-French-156-Mario-LemieuxBk.jpg",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1991-92-ud-french-611-hologram-1992-diamond",
           "base_number": "611",
+          "card_variation": "hologram-1992-diamond",
           "orientation_front": "portrait",
           "orientation_back": "portrait",
           "image_front": "img/cards/ML66/1991-92-Upper-Deck-French-611-Mario-LemieuxFr.jpg",
@@ -2298,8 +2600,9 @@
       "set_tcdb_href": "",
       "cards": [
         {
-          "id": "ml-1992-93-upper-deck-26",
+          "id": "ml-1992-93-upper-deck-26-hologram-1992-diamond",
           "base_number": "26",
+          "card_variation": "hologram-1992-diamond",
           "orientation_front": "portrait",
           "orientation_back": "portrait",
           "image_front": "img/cards/ML66/1992-93-Upper-Deck-26-Mario-LemieuxFr.jpg",
@@ -2309,8 +2612,21 @@
           "inCollection": true
         },
         {
-          "id": "ml-1992-93-upper-deck-433",
+          "id": "ml-1992-93-upper-deck-26-hologram-1993-text",
+          "base_number": "26",
+          "card_variation": "hologram-1993-text",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1992-93-Upper-Deck-26-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1992-93-Upper-Deck-26-Mario-LemieuxBk.jpg",
+          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1992-93-Upper-Deck-26-Mario-Lemieux",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1992-93-upper-deck-433-hologram-1992-diamond",
           "base_number": "433",
+          "card_variation": "hologram-1992-diamond",
           "orientation_front": "portrait",
           "orientation_back": "portrait",
           "image_front": "img/cards/ML66/1992-93-Upper-Deck-433-Mario-LemieuxFr.jpg",
@@ -2320,8 +2636,21 @@
           "inCollection": true
         },
         {
-          "id": "ml-1992-93-upper-deck-436",
+          "id": "ml-1992-93-upper-deck-433-hologram-1993-text",
+          "base_number": "433",
+          "card_variation": "hologram-1993-text",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1992-93-Upper-Deck-433-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1992-93-Upper-Deck-433-Mario-LemieuxBk.jpg",
+          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1992-93-Upper-Deck-433-Mario-Lemieux",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1992-93-upper-deck-436-hologram-1992-diamond",
           "base_number": "436",
+          "card_variation": "hologram-1992-diamond",
           "orientation_front": "portrait",
           "orientation_back": "portrait",
           "image_front": "img/cards/ML66/1992-93-Upper-Deck-436-Mario-LemieuxFr.jpg",
@@ -2331,8 +2660,33 @@
           "inCollection": true
         },
         {
-          "id": "ml-1992-93-upper-deck-454",
+          "id": "ml-1992-93-upper-deck-436-hologram-1993-text",
+          "base_number": "436",
+          "card_variation": "hologram-1993-text",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/1992-93-Upper-Deck-436-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1992-93-Upper-Deck-436-Mario-LemieuxBk.jpg",
+          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1992-93-Upper-Deck-436-Mario-Lemieux",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1992-93-upper-deck-454-hologram-1992-diamond",
           "base_number": "454",
+          "card_variation": "hologram-1992-diamond",
+          "orientation_front": "landscape",
+          "orientation_back": "landscape",
+          "image_front": "img/cards/ML66/1992-93-Upper-Deck-454-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/1992-93-Upper-Deck-454-Mario-LemieuxBk.jpg",
+          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1992-93-Upper-Deck-454-Mario-Lemieux",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-1992-93-upper-deck-454-hologram-1993-text",
+          "base_number": "454",
+          "card_variation": "hologram-1993-text",
           "orientation_front": "landscape",
           "orientation_back": "landscape",
           "image_front": "img/cards/ML66/1992-93-Upper-Deck-454-Mario-LemieuxFr.jpg",

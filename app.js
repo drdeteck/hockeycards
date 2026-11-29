@@ -811,6 +811,7 @@ function DataViewModel() {
             orientation_front: row.orientation_front || defaultOrientation,
             orientation_back: row.orientation_back || row.orientation_front || defaultOrientation,
             variant_note: row.variant_note || null,
+            card_variation: row.card_variation || null,
             set_name: setName,
             set_variation: setVariation || null,
             set_year_label: yearLabel,
@@ -1131,27 +1132,64 @@ function DataViewModel() {
         };
     };
 
+    // Route key for a card: its collector number, plus "-{card_variation}" when the same
+    // number exists in several physical variations (e.g. "59-hologram-1990-hockey").
+    self.CardRouteKey = function (card) {
+        if (!card) {
+            return '';
+        }
+        var number = (card.base_number || card.number || '').toString().trim();
+        if (number && card.card_variation) {
+            return number + '-' + card.card_variation;
+        }
+        return number;
+    };
+
+    // "hologram-1990-hockey" -> "Hologram 1990 Hockey"
+    self.FormatCardVariation = function (card) {
+        var variation = (card && card.card_variation) || '';
+        return variation.split('-').filter(Boolean).map(function (part) {
+            return part.charAt(0).toUpperCase() + part.slice(1);
+        }).join(' ');
+    };
+
     self.FindCardInData = function (collectionOrSubsetKey, cardKey) {
         var data = self.Data() || {};
         var normalizedKey = (cardKey || '').toString().trim().toUpperCase();
         var setKeys = Object.keys(data);
+        var keyOf = function (card) {
+            return self.CardRouteKey(card).toUpperCase();
+        };
+        var numberOf = function (card) {
+            return (card.base_number || card.number || '').toString().trim().toUpperCase();
+        };
+        // Exact route-key match first; a bare collector number (older links) falls back
+        // to the first variation of that number.
+        var findIn = function (cards) {
+            var fallback = null;
+            for (var j = 0; j < cards.length; j++) {
+                if (keyOf(cards[j]) === normalizedKey) {
+                    return cards[j];
+                }
+                if (!fallback && numberOf(cards[j]) === normalizedKey) {
+                    fallback = cards[j];
+                }
+            }
+            return fallback;
+        };
 
         for (var i = 0; i < setKeys.length; i++) {
             var setKey = setKeys[i];
             var setData = data[setKey] || {};
 
             if (setData.set_key === collectionOrSubsetKey) {
-                var setCards = setData.cards || [];
-                for (var j = 0; j < setCards.length; j++) {
-                    var setCard = setCards[j];
-                    var cardId = ((setCard.base_number || setCard.number || '').toString().trim().toUpperCase());
-                    if (cardId === normalizedKey) {
-                        return {
-                            card: setCard,
-                            collection: setData,
-                            insert: null
-                        };
-                    }
+                var setCard = findIn(setData.cards || []);
+                if (setCard) {
+                    return {
+                        card: setCard,
+                        collection: setData,
+                        insert: null
+                    };
                 }
             }
 
@@ -1161,17 +1199,13 @@ function DataViewModel() {
                 if (subset.set_key !== collectionOrSubsetKey) {
                     continue;
                 }
-                var subsetCards = subset.cards || [];
-                for (var m = 0; m < subsetCards.length; m++) {
-                    var subCard = subsetCards[m];
-                    var subCardId = ((subCard.base_number || subCard.number || '').toString().trim().toUpperCase());
-                    if (subCardId === normalizedKey) {
-                        return {
-                            card: subCard,
-                            collection: setData,
-                            insert: subset
-                        };
-                    }
+                var subCard = findIn(subset.cards || []);
+                if (subCard) {
+                    return {
+                        card: subCard,
+                        collection: setData,
+                        insert: subset
+                    };
                 }
             }
         }
@@ -1180,7 +1214,7 @@ function DataViewModel() {
     };
 
     self.BuildCardRoute = function (card, collectionOrSubset) {
-        var cardKey = card && (card.base_number || card.number);
+        var cardKey = self.CardRouteKey(card);
         if (!cardKey) {
             return '#';
         }
@@ -1396,8 +1430,8 @@ function DataViewModel() {
         }
 
         var items = self.FindCardsByName(ctx.card.name).filter(function (item) {
-            var ctxKey = (ctx.card.base_number || ctx.card.number || '').toString().toLowerCase();
-            var itemKey = (item.card.base_number || item.card.number || '').toString().toLowerCase();
+            var ctxKey = self.CardRouteKey(ctx.card).toLowerCase();
+            var itemKey = self.CardRouteKey(item.card).toLowerCase();
             var sameNumber = itemKey === ctxKey;
             var sameContainer = (item.insert ? item.insert.set_key : item.collection.set_key) === (ctx.insert ? ctx.insert.set_key : ctx.collection.set_key);
             return !(sameNumber && sameContainer);
@@ -1506,7 +1540,9 @@ function DataViewModel() {
             return 'NNO';
         }
 
-        return (ctx.card.base_number || ctx.card.number || 'NNO').toString().trim();
+        var number = (ctx.card.base_number || ctx.card.number || 'NNO').toString().trim();
+        var variation = self.FormatCardVariation(ctx.card);
+        return variation ? number + ' (' + variation + ')' : number;
     });
 
     self.CardPositionValue = ko.pureComputed(function () {
@@ -2236,7 +2272,9 @@ function DataViewModel() {
             return '';
         }
 
-        return (card.base_number || card.number || 'NNO').toString().trim();
+        var number = (card.base_number || card.number || 'NNO').toString().trim();
+        var variation = self.FormatCardVariation(card);
+        return variation ? number + ' (' + variation + ')' : number;
     };
 
     // unified dispatcher for the card-template: uses set name for mario, omits it for McD

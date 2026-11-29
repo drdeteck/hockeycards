@@ -437,9 +437,10 @@
                     "type": "string",
                     "description": "Optional legacy card type label."
                 },
-                "variation": {
+                "card_variation": {
                     "type": "string",
-                    "description": "Optional variation label."
+                    "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                    "description": "Optional lowercase slug for a physical variation of the same card number (e.g. \"hologram-1990-hockey\"). Each variation is its own card entry, and the slug is appended to the card id (\"ml-1990-91-upper-deck-59-hologram-1990-hockey\") and route key (\"59-hologram-1990-hockey\")."
                 },
                 "_parent_key": {
                     "type": "string",

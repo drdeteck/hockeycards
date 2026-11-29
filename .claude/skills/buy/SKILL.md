@@ -39,6 +39,7 @@ Grep the data files for the `id`, image path, or a regex built from year + produ
 - **Season:** listings often give a single year or the wrong season. Search both adjacent seasons (`2026` → `2026-27`, also check `2025-26`) before saying a card is missing.
 - **Numbers:** sellers write `#3`, `T-15`, `TC10`, or a point value for NNO cards. Compare loosely.
 - **Variation in the listing** (e.g. "Scratched"): if the data has only one entry, update it and mention the variation. Don't add `variant_note` unless asked.
+- **`card_variation` entries:** a few cards (1990-91 to 1992-93 Upper Deck base, English and French) exist as several entries with the same number, one per back hologram (`hologram-1990-hockey`, `hologram-1990-comic`, `hologram-1990-baseball`, `hologram-1991-text`, `hologram-1992-diamond`, `hologram-1993-text`). Their ids end with that slug. Match the variation from the listing or the back photo; if it can't be told, ask which one.
 
 If two entries still match equally well, ask one short question. If no entry exists, say so and suggest importing it (the `ml66-add-from-tcdb` / `ml66-card-structure` skills). Don't create a card silently.
 

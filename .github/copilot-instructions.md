@@ -106,6 +106,7 @@ Dataset (JSON root object)
 | `#McD91-92` | View set `McD91-92` |
 | `#McD91-92/Mc-1` | View card `Mc-1` in set `McD91-92` |
 | `#McD98-99/WayneGretzkyTeammates/T12` | View card `T12` in subset `WayneGretzkyTeammates` of set `McD98-99` |
+| `#1990-91-upper-deck/59-hologram-1990-hockey` | View the `hologram-1990-hockey` variation of card `59` (cards with `card_variation` only) |
 
 ---
 
@@ -166,6 +167,7 @@ Mario Lemieux set keys have **no prefix** (e.g. `"1985-86-o-pee-chee"`), not `"m
   // --- Card details ---
   "team":             "Pittsburgh Penguins",
   "variant_note":     "Rookie",              // optional: variant label (e.g. "Rookie", "French")
+  "card_variation":   "hologram-1990-hockey", // optional, rare: lowercase slug for a physical variation of the same number (see below)
 
   // --- Images ---
   "orientation_front": "portrait",           // "portrait" | "landscape" | "square"
@@ -190,6 +192,7 @@ Mario Lemieux set keys have **no prefix** (e.g. `"1985-86-o-pee-chee"`), not `"m
 - `price` — float; paid price when `inCollection` is `true`, otherwise market or reference price; displayed on card detail view and used for collection value calculations
 - `base_number` — canonical card identifier used in URLs and data lookups
 - `image_front` / `image_back` — relative paths from repo root; empty string if image not yet added
+- `card_variation` — rare. Use only when the same card number exists in several physical variations that are tracked separately (today: back holograms on 1990-91, 1991-92 and 1992-93 Upper Deck base, English and French). Each variation is its own card entry with the same `base_number`, and the slug is appended to the `id` (`ml-1990-91-upper-deck-59-hologram-1990-hockey`) and to the card route (`#1990-91-upper-deck/59-hologram-1990-hockey`). A route with only the number opens the first variation. Variations may share the same images. Hologram slugs in use: `hologram-1990-hockey`, `hologram-1990-comic`, `hologram-1990-baseball`, `hologram-1991-text`, `hologram-1992-diamond`, `hologram-1993-text`.
 - `serial_total` — use for serial-numbered cards (e.g. `/299`) and set it to the plain integer run size. Do **not** use `variant_note` or `serial_number` for serial numbers — there is no tracking of the specific numbered copy pulled (e.g. "1541/1996"), only the run size.
 
 ---
