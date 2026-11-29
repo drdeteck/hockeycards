@@ -2,7 +2,7 @@
     "$schema": "http://json-schema.org/draft-07/schema#",
     "$id": "https://ml66.philippelavoie.com/schemas/hockey-card.schema.json",
     "title": "Hockey Card Collection",
-    "description": "Schema for hockey card collection data. Supports either the repository's wrapped dataset format (with required card IDs) or a legacy direct map of set identifiers to sets (where card IDs are optional).",
+    "description": "Schema for hockey card collection data. Supports either the repository's wrapped dataset format or a direct map of set identifiers to sets. Every card requires an id.",
     "type": "object",
     "oneOf": [
         {
@@ -25,11 +25,11 @@
         },
         "setMap": {
             "type": "object",
-            "description": "Legacy root map whose property names are unique set identifiers.",
+            "description": "Root map whose property names are unique set identifiers (used by datasets without a metadata wrapper).",
             "minProperties": 1,
             "patternProperties": {
                 "^(?!(dataset|version|player|updated_at|image_folder|sets)$)[A-Za-z0-9][A-Za-z0-9._-]*$": {
-                    "$ref": "#/definitions/legacySet"
+                    "$ref": "#/definitions/set"
                 }
             },
             "additionalProperties": false
@@ -166,7 +166,7 @@
             "additionalProperties": false
         },
         "set": {
-            "description": "A complete card release in a wrapped dataset document (cards require id).",
+            "description": "A complete card release.",
             "allOf": [
                 {
                     "$ref": "#/definitions/setBase"
@@ -183,28 +183,6 @@
                     "type": "array",
                     "items": {
                         "$ref": "#/definitions/subset"
-                    }
-                }
-            }
-        },
-        "legacySet": {
-            "description": "A complete card release in a legacy set-map document (card id is optional).",
-            "allOf": [
-                {
-                    "$ref": "#/definitions/setBase"
-                }
-            ],
-            "properties": {
-                "cards": {
-                    "type": "array",
-                    "items": {
-                        "$ref": "#/definitions/legacyCard"
-                    }
-                },
-                "subsets": {
-                    "type": "array",
-                    "items": {
-                        "$ref": "#/definitions/legacySubset"
                     }
                 }
             }
@@ -284,7 +262,7 @@
             "additionalProperties": false
         },
         "subset": {
-            "description": "A named secondary release belonging to a parent set in a wrapped dataset document.",
+            "description": "A named secondary release belonging to a parent set.",
             "allOf": [
                 {
                     "$ref": "#/definitions/subsetBase"
@@ -299,25 +277,9 @@
                 }
             }
         },
-        "legacySubset": {
-            "description": "A named secondary release belonging to a parent set in a legacy set-map document.",
-            "allOf": [
-                {
-                    "$ref": "#/definitions/subsetBase"
-                }
-            ],
-            "properties": {
-                "cards": {
-                    "type": "array",
-                    "items": {
-                        "$ref": "#/definitions/legacyCard"
-                    }
-                }
-            }
-        },
-        "legacyCard": {
+        "card": {
             "type": "object",
-            "description": "An individual hockey card and its collection metadata in a legacy set-map dataset (id is optional).",
+            "description": "An individual hockey card and its collection metadata.",
             "properties": {
                 "id": {
                     "type": "string",
@@ -493,21 +455,10 @@
                 }
             },
             "required": [
+                "id",
                 "base_number"
             ],
             "additionalProperties": false
-        },
-        "card": {
-            "description": "An individual hockey card and its collection metadata in a wrapped dataset document (id is required).",
-            "allOf": [
-                {
-                    "$ref": "#/definitions/legacyCard"
-                }
-            ],
-            "required": [
-                "id",
-                "base_number"
-            ]
         }
     }
 }

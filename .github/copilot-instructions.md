@@ -159,7 +159,7 @@ Mario Lemieux set keys have **no prefix** (e.g. `"1985-86-o-pee-chee"`), not `"m
 ```js
 {
   // --- Identity ---
-  "id":               "ml-1985-86-opc-9",    // unique card id (required in wrapped datasets; optional in legacy setMap datasets)
+  "id":               "ml-1985-86-opc-9",    // unique card id (required in every dataset)
   "base_number":      "9",                   // card number as printed; used as the canonical key
   "name":             "Mario Lemieux",       // player name
 
