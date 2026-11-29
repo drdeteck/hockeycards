@@ -2575,10 +2575,15 @@ function DataViewModel() {
 
             var serialGroups = [];
 
+            // Small groups (~7-12 links) on round boundaries so two groups can share a row
+            // on narrow/vertical screens instead of one long group wrapping a stretched remainder.
             var serialRanges = [
-                { label: 'upTo250', max: 250 },
-                { label: '251To499', min: 251, max: 499 },
-                { label: '500To999', min: 500, max: 999 },
+                { label: 'upTo99', max: 99 },
+                { label: '100To199', min: 100, max: 199 },
+                { label: '200To299', min: 200, max: 299 },
+                { label: '300To499', min: 300, max: 499 },
+                { label: '500To749', min: 500, max: 749 },
+                { label: '750To999', min: 750, max: 999 },
                 { label: '1000To1999', min: 1000, max: 1999 },
                 { label: '2000Plus', min: 2000 }
             ];
