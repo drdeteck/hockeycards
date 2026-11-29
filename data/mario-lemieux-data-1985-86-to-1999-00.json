@@ -2672,18 +2672,6 @@
           "inCollection": false
         },
         {
-          "id": "ml-1992-93-upper-deck-454-hologram-1992-diamond",
-          "base_number": "454",
-          "card_variation": "hologram-1992-diamond",
-          "orientation_front": "landscape",
-          "orientation_back": "landscape",
-          "image_front": "img/cards/ML66/1992-93-Upper-Deck-454-Mario-LemieuxFr.jpg",
-          "image_back": "img/cards/ML66/1992-93-Upper-Deck-454-Mario-LemieuxBk.jpg",
-          "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1992-93-Upper-Deck-454-Mario-Lemieux",
-          "team": "Pittsburgh Penguins",
-          "inCollection": false
-        },
-        {
           "id": "ml-1992-93-upper-deck-454-hologram-1993-text",
           "base_number": "454",
           "card_variation": "hologram-1993-text",
