@@ -124,6 +124,25 @@
               "isMemorabilia": true
             }
           ]
+        },
+        {
+          "set_key": "2011-12-in-the-game-canada-vs-the-world-great-moments",
+          "set_name": "Great Moments",
+          "set_display_name": "2011-12 In The Game Canada vs. The World - Great Moments",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2011-12-in-the-game-canada-vs-the-world-great-moments-gm-07",
+              "base_number": "GM-07",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2011-12-In-The-Game-Canada-vs-The-World---Great-Moments-GM-07-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2011-12-In-The-Game-Canada-vs-The-World---Great-Moments-GM-07-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Team Canada",
+              "inCollection": false
+            }
+          ]
         }
       ]
     },
@@ -706,6 +725,7 @@
         {
           "set_key": "2012-13-o-pee-chee-rainbow",
           "set_name": "Rainbow",
+          "set_type": "parallel",
           "set_display_name": "2012-13 O-Pee-Chee - Rainbow",
           "set_tcdb_href": "",
           "cards": [
@@ -758,6 +778,26 @@
               "team": "Pittsburgh Penguins",
               "inCollection": true,
               "price": 3.25
+            }
+          ]
+        },
+        {
+          "set_key": "2012-13-o-pee-chee-wrapper-redemption-red",
+          "set_name": "Wrapper Redemption Red",
+          "set_type": "parallel",
+          "set_display_name": "2012-13 O-Pee-Chee - Wrapper Redemption Red",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2012-13-o-pee-chee-wrapper-redemption-red-597",
+              "base_number": "597",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2012-13-O-Pee-Chee---Wrapper-Redemption-Red-597-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2012-13-O-Pee-Chee---Wrapper-Redemption-Red-597-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
             }
           ]
         }
@@ -824,6 +864,36 @@
               "orientation_back": "portrait",
               "image_front": "img/cards/ML66/2012-13-Panini-Classics-Signatures---Banner-Numbers-EN9-Mario-LemieuxFr.jpg",
               "image_back": "img/cards/ML66/2012-13-Panini-Classics-Signatures---Banner-Numbers-EN9-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        }
+      ]
+    },
+    "2012-13-panini-father-s-day": {
+      "set_key": "2012-13-panini-father-s-day",
+      "set_name": "Panini Father's Day",
+      "set_year_label": "2012-13",
+      "set_year_start": 2012,
+      "set_year_end": 2013,
+      "set_display_name": "2012-13 Panini Father's Day",
+      "set_tcdb_href": "",
+      "subsets": [
+        {
+          "set_key": "2012-13-panini-father-s-day-legends",
+          "set_name": "Legends",
+          "set_display_name": "2012-13 Panini Father's Day - Legends",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2012-13-panini-father-s-day-legends-2",
+              "base_number": "2",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2012-13-Panini-Father-s-Day---Legends-2-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2012-13-Panini-Father-s-Day---Legends-2-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "inCollection": false
@@ -920,6 +990,41 @@
           "team": "Pittsburgh Penguins",
           "inCollection": true,
           "price": 8
+        },
+        {
+          "id": "ml-2012-13-sp-authentic-186",
+          "base_number": "186",
+          "orientation_front": "landscape",
+          "orientation_back": "landscape",
+          "image_front": "img/cards/ML66/2012-13-SP-Authentic-186-Mario-Lemieux--Jaromir-JagrFr.jpg",
+          "image_back": "img/cards/ML66/2012-13-SP-Authentic-186-Mario-Lemieux--Jaromir-JagrBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "variant_note": "w/ Jaromir Jagr",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2012-13-sp-authentic-200",
+          "base_number": "200",
+          "orientation_front": "portrait",
+          "orientation_back": "landscape",
+          "image_front": "img/cards/ML66/2012-13-SP-Authentic-200-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2012-13-SP-Authentic-200-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Team Canada",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2012-13-sp-authentic-208",
+          "base_number": "208",
+          "orientation_front": "landscape",
+          "orientation_back": "landscape",
+          "image_front": "img/cards/ML66/2012-13-SP-Authentic-208-Wayne-Gretzky--Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2012-13-SP-Authentic-208-Wayne-Gretzky--Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Team Canada",
+          "variant_note": "w/ Wayne Gretzky",
+          "inCollection": false
         }
       ],
       "subsets": [
@@ -1067,8 +1172,8 @@
             {
               "id": "ml-2012-13-upper-deck-silver-skates-ss37",
               "base_number": "SS37",
-              "orientation_front": "portrait",
-              "orientation_back": "portrait",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
               "image_front": "img/cards/ML66/2012-13-Upper-Deck---Silver-Skates-SS37-Mario-LemieuxFr.jpg",
               "image_back": "img/cards/ML66/2012-13-Upper-Deck---Silver-Skates-SS37-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
@@ -3344,6 +3449,25 @@
               "orientation_back": "portrait",
               "image_front": "img/cards/ML66/2012-13-Fleer-Retro---Tradition-Electrifying-11-Mario-LemieuxFr.jpg",
               "image_back": "img/cards/ML66/2012-13-Fleer-Retro---Tradition-Electrifying-11-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        },
+        {
+          "set_key": "2012-13-fleer-retro-ultra-stars-gold",
+          "set_name": "Ultra Stars Gold",
+          "set_display_name": "2012-13 Fleer Retro - Ultra Stars Gold",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2012-13-fleer-retro-ultra-stars-gold-14us",
+              "base_number": "14US",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2012-13-Fleer-Retro---Ultra-Stars-Gold-14US-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2012-13-Fleer-Retro---Ultra-Stars-Gold-14US-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "inCollection": false

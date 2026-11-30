@@ -11347,6 +11347,28 @@
         }
       ]
     },
+    "2006-07-in-the-game-used-international-ice": {
+      "set_key": "2006-07-in-the-game-used-international-ice",
+      "set_name": "In The Game Used International Ice",
+      "set_year_label": "2006-07",
+      "set_year_start": 2006,
+      "set_year_end": 2007,
+      "set_display_name": "2006-07 In The Game Used International Ice",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2006-07-in-the-game-used-international-ice-17",
+          "base_number": "17",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2006-07-In-The-Game-Used-International-Ice-17-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2006-07-In-The-Game-Used-International-Ice-17-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Team Canada",
+          "inCollection": false
+        }
+      ]
+    },
     "2006-07-parkhurst": {
       "set_key": "2006-07-parkhurst",
       "set_name": "Parkhurst",
@@ -11660,6 +11682,38 @@
               "inCollection": false
             }
           ]
+        },
+        {
+          "set_key": "2007-08-ultra-generations-past-present-future",
+          "set_name": "Generations: Past, Present, Future",
+          "set_display_name": "2007-08 Ultra - Generations: Past, Present, Future",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2007-08-ultra-generations-past-present-future-g1",
+              "base_number": "G1",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "img/cards/ML66/2007-08-Ultra---Generations-Past-Present-Future-G1-Mario-Lemieux--Marc-Andre-Fleury--Evgeni-MalkinFr.jpg",
+              "image_back": "img/cards/ML66/2007-08-Ultra---Generations-Past-Present-Future-G1-Mario-Lemieux--Marc-Andre-Fleury--Evgeni-MalkinBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "variant_note": "w/ Marc-Andre Fleury & Evgeni Malkin",
+              "inCollection": false
+            },
+            {
+              "id": "ml-2007-08-ultra-generations-past-present-future-g6",
+              "base_number": "G6",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "img/cards/ML66/2007-08-Ultra---Generations-Past-Present-Future-G6-Mario-Lemieux--Sidney-Crosby--Jordan-StaalFr.jpg",
+              "image_back": "img/cards/ML66/2007-08-Ultra---Generations-Past-Present-Future-G6-Mario-Lemieux--Sidney-Crosby--Jordan-StaalBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "variant_note": "w/ Sidney Crosby & Jordan Staal",
+              "inCollection": false
+            }
+          ]
         }
       ]
     },
@@ -11759,26 +11813,26 @@
       ],
       "subsets": []
     },
-    "2008-09-artifacts": {
-      "set_key": "2008-09-artifacts",
-      "set_name": "Artifacts",
+    "2008-09-upper-deck-artifacts": {
+      "set_key": "2008-09-upper-deck-artifacts",
+      "set_name": "Upper Deck Artifacts",
       "set_year_label": "2008-09",
       "set_year_start": 2008,
       "set_year_end": 2009,
-      "set_display_name": "2008-09 Artifacts",
+      "set_display_name": "2008-09 Upper Deck Artifacts",
       "set_tcdb_href": "",
       "cards": [
         {
-          "base_number": "20",
           "id": "ml-2008-09-artifacts-20",
-          "image_back": "img/cards/ML66/2008-09-Upper-Deck-Artifacts-20-Mario-LemieuxBk.jpg",
-          "image_front": "img/cards/ML66/2008-09-Upper-Deck-Artifacts-20-Mario-LemieuxFr.jpg",
-          "inCollection": true,
-          "orientation_back": "portrait",
+          "base_number": "20",
           "orientation_front": "portrait",
-          "price": 1.36,
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2008-09-Upper-Deck-Artifacts-20-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2008-09-Upper-Deck-Artifacts-20-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
-          "team": "Pittsburgh Penguins"
+          "team": "Pittsburgh Penguins",
+          "inCollection": true,
+          "price": 1.36
         },
         {
           "id": "ml-2008-09-artifacts-109",
@@ -11789,8 +11843,8 @@
           "image_back": "img/cards/ML66/2008-09-Upper-Deck-Artifacts-109-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false,
-          "serial_total": 999
+          "serial_total": 999,
+          "inCollection": false
         }
       ]
     },
@@ -12349,6 +12403,29 @@
         }
       ]
     },
+    "2006-07-upper-deck-the-cup": {
+      "set_key": "2006-07-upper-deck-the-cup",
+      "set_name": "Upper Deck The Cup",
+      "set_year_label": "2006-07",
+      "set_year_start": 2006,
+      "set_year_end": 2007,
+      "set_display_name": "2006-07 Upper Deck The Cup",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2006-07-upper-deck-the-cup-75",
+          "base_number": "75",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2006-07-Upper-Deck-The-Cup-75-Mario-LemieuxFr.jpg",
+          "image_back": "",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "serial_total": 249,
+          "inCollection": false
+        }
+      ]
+    },
     "2007-08-fleer-hot-prospects": {
       "set_key": "2007-08-fleer-hot-prospects",
       "set_name": "Fleer Hot Prospects",
@@ -12445,6 +12522,29 @@
         }
       ],
       "subsets": []
+    },
+    "2007-08-upper-deck-the-cup": {
+      "set_key": "2007-08-upper-deck-the-cup",
+      "set_name": "Upper Deck The Cup",
+      "set_year_label": "2007-08",
+      "set_year_start": 2007,
+      "set_year_end": 2008,
+      "set_display_name": "2007-08 Upper Deck The Cup",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2007-08-upper-deck-the-cup-23",
+          "base_number": "23",
+          "orientation_front": "portrait",
+          "orientation_back": "landscape",
+          "image_front": "img/cards/ML66/2007-08-Upper-Deck-The-Cup-23-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2007-08-Upper-Deck-The-Cup-23-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "serial_total": 249,
+          "inCollection": false
+        }
+      ]
     },
     "2008-09-sp-authentic": {
       "set_key": "2008-09-sp-authentic",
@@ -12663,6 +12763,25 @@
               "orientation_back": "portrait",
               "image_front": "img/cards/ML66/2009-10-Upper-Deck-Champ's---Green-80-Mario-LemieuxFr.jpg",
               "image_back": "img/cards/ML66/2009-10-Upper-Deck-Champ's---Green-80-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        },
+        {
+          "set_key": "2009-10-upper-deck-champs-red",
+          "set_name": "Red",
+          "set_display_name": "2009-10 Upper Deck Champ's - Red",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2009-10-upper-deck-champs-red-80",
+              "base_number": "80",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2009-10-Upper-Deck-Champs---Red-80-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2009-10-Upper-Deck-Champs---Red-80-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "inCollection": false

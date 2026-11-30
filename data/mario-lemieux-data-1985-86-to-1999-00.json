@@ -9429,8 +9429,8 @@
               "tcdb_href": "",
               "name": "Mario Lemieux",
               "team": "Pittsburgh Penguins",
-              "inCollection": false,
-              "price": 30
+              "inCollection": true,
+              "price": 19.28
             }
           ]
         },
