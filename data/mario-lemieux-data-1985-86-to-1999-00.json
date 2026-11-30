@@ -510,7 +510,8 @@
           "image_back": "img/cards/ML66/1990-91-Score-Hottest-and-Rising-Stars-34-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true,
+          "price": 1.00
         }
       ]
     },

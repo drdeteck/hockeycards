@@ -12250,7 +12250,8 @@
               "image_back": "img/cards/ML66/2009-10-O-Pee-Chee---Canadian-Heroes-Foil-CBH18-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Team Canada",
-              "inCollection": false
+              "inCollection": true,
+              "price": 22.12
             }
           ]
         }
