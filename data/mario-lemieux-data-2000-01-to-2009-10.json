@@ -12234,6 +12234,25 @@
               "price": 4.99
             }
           ]
+        },
+        {
+          "set_key": "2009-10-o-pee-chee-canadian-heroes-foil",
+          "set_name": "Canadian Heroes Foil",
+          "set_display_name": "2009-10 O-Pee-Chee - Canadian Heroes Foil",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2009-10-o-pee-chee-canadian-heroes-foil-cbh18",
+              "base_number": "CBH18",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "img/cards/ML66/2009-10-O-Pee-Chee---Canadian-Heroes-Foil-CBH18-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2009-10-O-Pee-Chee---Canadian-Heroes-Foil-CBH18-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Team Canada",
+              "inCollection": false
+            }
+          ]
         }
       ]
     },
