@@ -12791,6 +12791,315 @@
         }
       ]
     },
+    "2009-10-upper-deck-20th-anniversary": {
+      "set_key": "2009-10-upper-deck-20th-anniversary",
+      "set_name": "Upper Deck 20th Anniversary",
+      "set_year_label": "2009-10",
+      "set_year_start": 2009,
+      "set_year_end": 2010,
+      "set_display_name": "2009-10 Upper Deck 20th Anniversary",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-296",
+          "base_number": "296",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-296-Pittsburgh-PenguinsFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-296-Pittsburgh-PenguinsBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-297",
+          "base_number": "297",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-297-Pittsburgh-PenguinsFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-297-Pittsburgh-PenguinsBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-298",
+          "base_number": "298",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-298-Pittsburgh-PenguinsFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-298-Pittsburgh-PenguinsBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-299",
+          "base_number": "299",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-299-Pittsburgh-PenguinsFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-299-Pittsburgh-PenguinsBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-300",
+          "base_number": "300",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-300-Pittsburgh-PenguinsFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-300-Pittsburgh-PenguinsBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-441",
+          "base_number": "441",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-441-Pittsburgh-PenguinsFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-441-Pittsburgh-PenguinsBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-442",
+          "base_number": "442",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-442-Pittsburgh-PenguinsFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-442-Pittsburgh-PenguinsBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-443",
+          "base_number": "443",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-443-Pittsburgh-PenguinsFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-443-Pittsburgh-PenguinsBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-444",
+          "base_number": "444",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-444-Pittsburgh-PenguinsFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-444-Pittsburgh-PenguinsBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-446",
+          "base_number": "446",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-446-Pittsburgh-PenguinsFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-446-Pittsburgh-PenguinsBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-601",
+          "base_number": "601",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-601-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-601-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-602",
+          "base_number": "602",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-602-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-602-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-603",
+          "base_number": "603",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-603-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-603-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-604",
+          "base_number": "604",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-604-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-604-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-605",
+          "base_number": "605",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-605-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-605-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-971",
+          "base_number": "971",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-971-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-971-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-972",
+          "base_number": "972",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-972-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-972-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-973",
+          "base_number": "973",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-973-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-973-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-974",
+          "base_number": "974",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-974-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-974-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-975",
+          "base_number": "975",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-975-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-975-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-1071",
+          "base_number": "1071",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-1071-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-1071-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-1072",
+          "base_number": "1072",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-1072-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-1072-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-1073",
+          "base_number": "1073",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-1073-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-1073-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-1074",
+          "base_number": "1074",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-1074-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-1074-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        },
+        {
+          "id": "ml-2009-10-upper-deck-20th-anniversary-1075",
+          "base_number": "1075",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-1075-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-20th-Anniversary-1075-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        }
+      ]
+    },
+    "2009-10-upper-deck-heroes": {
+      "set_key": "2009-10-upper-deck-heroes",
+      "set_name": "Upper Deck Heroes",
+      "set_year_label": "2009-10",
+      "set_year_start": 2009,
+      "set_year_end": 2010,
+      "set_display_name": "2009-10 Upper Deck Heroes",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2009-10-upper-deck-heroes-486",
+          "base_number": "486",
+          "orientation_front": "landscape",
+          "orientation_back": "landscape",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-Heroes-486-Terry-Bradshaw--Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-Heroes-486-Terry-Bradshaw--Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "variant_note": "w/ Terry Bradshaw",
+          "inCollection": false
+        }
+      ]
+    },
     "2009-10-spx": {
       "set_key": "2009-10-spx",
       "set_name": "SPx",
