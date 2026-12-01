@@ -364,7 +364,8 @@
               "image_back": "img/cards/ML66/2000-01-Be-a-Player-Signature-Series-He-Shoots-He-Scores-Points-NNO-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 5
             }
           ]
         }
@@ -7345,7 +7346,7 @@
               "orientation_front": "portrait",
               "orientation_back": "portrait",
               "image_front": "img/cards/ML66/2002-03-Upper-Deck-MVP---Classics-148-Mario-LemieuxFr.jpg",
-              "image_back": "",
+              "image_back": "img/cards/ML66/2002-03-Upper-Deck-MVP---Classics-148-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "inCollection": true,
@@ -12029,6 +12030,27 @@
           "team": "Pittsburgh Penguins",
           "inCollection": false
         }
+      ],
+      "subsets": [
+        {
+          "set_key": "2008-09-upper-deck-black-diamond-premier-die-cut",
+          "set_name": "Premier Die Cut",
+          "set_display_name": "2008-09 Upper Deck Black Diamond - Premier Die Cut",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2008-09-upper-deck-black-diamond-premier-die-cut-pdc58",
+              "base_number": "PDC58",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2008-09-Upper-Deck-Black-Diamond---Premier-Die-Cut-PDC58-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2008-09-Upper-Deck-Black-Diamond---Premier-Die-Cut-PDC58-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        }
       ]
     },
     "2008-09-upper-deck-champ-s": {
@@ -13418,6 +13440,29 @@
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
           "serial_total": 499,
+          "inCollection": false
+        }
+      ]
+    },
+    "2009-10-upper-deck-the-cup": {
+      "set_key": "2009-10-upper-deck-the-cup",
+      "set_name": "Upper Deck The Cup",
+      "set_year_label": "2009-10",
+      "set_year_start": 2009,
+      "set_year_end": 2010,
+      "set_display_name": "2009-10 Upper Deck The Cup",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2009-10-upper-deck-the-cup-48",
+          "base_number": "48",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2009-10-Upper-Deck-The-Cup-48-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2009-10-Upper-Deck-The-Cup-48-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "serial_total": 249,
           "inCollection": false
         }
       ]

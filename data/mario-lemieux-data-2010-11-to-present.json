@@ -146,6 +146,28 @@
         }
       ]
     },
+    "2011-12-in-the-game-national-sports-collectors-convention-vip": {
+      "set_key": "2011-12-in-the-game-national-sports-collectors-convention-vip",
+      "set_name": "In The Game National Sports Collectors Convention VIP",
+      "set_year_label": "2011-12",
+      "set_year_start": 2011,
+      "set_year_end": 2012,
+      "set_display_name": "2011-12 In The Game National Sports Collectors Convention VIP",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2011-12-in-the-game-national-sports-collectors-convention-vip-vip-01",
+          "base_number": "VIP-01",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2011-12-In-The-Game-National-Sports-Collectors-Convention-VIP-VIP-01-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2011-12-In-The-Game-National-Sports-Collectors-Convention-VIP-VIP-01-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        }
+      ]
+    },
     "2011-12-o-pee-chee": {
       "set_key": "2011-12-o-pee-chee",
       "set_name": "O-Pee-Chee",
@@ -459,6 +481,28 @@
               "inCollection": true
             }
           ]
+        }
+      ]
+    },
+    "2011-12-upper-deck-world-of-sports": {
+      "set_key": "2011-12-upper-deck-world-of-sports",
+      "set_name": "Upper Deck World of Sports",
+      "set_year_label": "2011-12",
+      "set_year_start": 2011,
+      "set_year_end": 2012,
+      "set_display_name": "2011-12 Upper Deck World of Sports",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2011-12-upper-deck-world-of-sports-356",
+          "base_number": "356",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2011-12-Upper-Deck-World-of-Sports-356-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2011-12-Upper-Deck-World-of-Sports-356-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Team Canada",
+          "inCollection": false
         }
       ]
     },
@@ -896,7 +940,8 @@
               "image_back": "img/cards/ML66/2012-13-Panini-Father-s-Day---Legends-2-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 2.86
             }
           ]
         }
@@ -6258,8 +6303,8 @@
               "base_number": "2",
               "orientation_front": "portrait",
               "orientation_back": "portrait",
-              "image_front": "",
-              "image_back": "",
+              "image_front": "img/cards/ML66/2022-23-Upper-Deck-Stature---Photo-Variant-2-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2022-23-Upper-Deck-Stature---Photo-Variant-2-Mario-LemieuxBk.jpg",
               "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/395706/cid/23061391/2022-23-Upper-Deck-Stature-Photo-Variant-2-Mario-Lemieux",
               "team": "Pittsburgh Penguins",
               "serial_total": 99,
@@ -6313,6 +6358,25 @@
               "orientation_back": "portrait",
               "image_front": "img/cards/ML66/2022-23-Upper-Deck-Synergy---Red-66-Mario-LemieuxFr.jpg",
               "image_back": "img/cards/ML66/2022-23-Upper-Deck-Synergy---Red-66-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        },
+        {
+          "set_key": "2022-23-upper-deck-synergy-red-codes",
+          "set_name": "Red Codes",
+          "set_display_name": "2022-23 Upper Deck Synergy - Red Codes",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2022-23-upper-deck-synergy-red-codes-66",
+              "base_number": "66",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2022-23-Upper-Deck-Synergy---Red-Codes-66-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2022-23-Upper-Deck-Synergy---Red-Codes-66-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "inCollection": true,
@@ -6537,7 +6601,8 @@
               "image_back": "img/cards/ML66/2023-24-Parkhurst-Champions---Silver-268-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 2.86
             }
           ]
         },
@@ -8321,6 +8386,27 @@
           "inCollection": true,
           "price": 4.99
         }
+      ],
+      "subsets": [
+        {
+          "set_key": "2010-11-upper-deck-black-diamond-team-canada",
+          "set_name": "Team Canada",
+          "set_display_name": "2010-11 Upper Deck Black Diamond - Team Canada",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2010-11-upper-deck-black-diamond-team-canada-tc-ml",
+              "base_number": "TC-ML",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2010-11-Upper-Deck-Black-Diamond---Team-Canada-TC-ML-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2010-11-Upper-Deck-Black-Diamond---Team-Canada-TC-ML-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Team Canada",
+              "inCollection": false
+            }
+          ]
+        }
       ]
     },
     "2010-11-upper-deck-artifacts": {
@@ -8394,6 +8480,28 @@
               "inCollection": false
             }
           ]
+        }
+      ]
+    },
+    "2010-11-upper-deck-world-of-sports": {
+      "set_key": "2010-11-upper-deck-world-of-sports",
+      "set_name": "Upper Deck World of Sports",
+      "set_year_label": "2010-11",
+      "set_year_start": 2010,
+      "set_year_end": 2011,
+      "set_display_name": "2010-11 Upper Deck World of Sports",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2010-11-upper-deck-world-of-sports-310",
+          "base_number": "310",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2010-11-Upper-Deck-World-of-Sports-310-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2010-11-Upper-Deck-World-of-Sports-310-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Team Canada",
+          "inCollection": false
         }
       ]
     },
@@ -8569,6 +8677,26 @@
               "team": "Pittsburgh Penguins",
               "inCollection": true,
               "price": 5.50
+            }
+          ]
+        },
+        {
+          "set_key": "2010-11-playoff-contenders-draft-tandems",
+          "set_name": "Draft Tandems",
+          "set_display_name": "2010-11 Playoff Contenders - Draft Tandems",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2010-11-playoff-contenders-draft-tandems-5",
+              "base_number": "5",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "img/cards/ML66/2010-11-Playoff-Contenders---Draft-Tandems-5-Patrick-Roy--Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2010-11-Playoff-Contenders---Draft-Tandems-5-Patrick-Roy--Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "variant_note": "w/ Patrick Roy",
+              "inCollection": false
             }
           ]
         }
@@ -8900,8 +9028,8 @@
           "base_number": "167",
           "orientation_front": "portrait",
           "orientation_back": "portrait",
-          "image_front": "",
-          "image_back": "",
+          "image_front": "img/cards/ML66/2026-27-Upper-Deck-Team-Canada-167-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2026-27-Upper-Deck-Team-Canada-167-Mario-LemieuxBk.jpg",
           "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/662113/cid/38692535/2026-Upper-Deck-Team-Canada-167-Mario-Lemieux",
           "team": "Team Canada",
           "inCollection": true,
@@ -8958,7 +9086,7 @@
           "set_tcdb_href": "https://www.tcdb.com/ViewSet.cfm/sid/663525/2026-Upper-Deck-Team-Canada-Representing-the-Flag-Pink",
           "cards": [
             {
-              "id": "ml-2026-27-upper-deck-team-canada-representing-the-flag-rf-8",
+              "id": "ml-2026-27-upper-deck-team-canada-representing-the-flag-pink-rf-8",
               "base_number": "RF-8",
               "orientation_front": "landscape",
               "orientation_back": "landscape",
