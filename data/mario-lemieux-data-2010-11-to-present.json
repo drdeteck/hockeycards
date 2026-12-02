@@ -4845,7 +4845,8 @@
               "image_back": "img/cards/ML66/2018-19-O-Pee-Chee-Coast-to-Coast---Franchise-Heroes-G-20-Sidney-Crosby--Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 4.95
             }
           ]
         },

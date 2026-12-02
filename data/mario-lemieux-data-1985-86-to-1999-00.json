@@ -601,7 +601,7 @@
           "image_back": "img/cards/ML66/1990-91-Upper-Deck-144-Mario-LemieuxBk.jpg",
           "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1990-91-Upper-Deck-144-Mario-Lemieux",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true
         },
         {
           "id": "ml-1990-91-upper-deck-144-hologram-1990-baseball",
@@ -637,7 +637,7 @@
           "image_back": "img/cards/ML66/1990-91-Upper-Deck-305-Mario-LemieuxBk.jpg",
           "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/1990-91-Upper-Deck-305-Mario-Lemieux",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true
         },
         {
           "id": "ml-1990-91-upper-deck-305-hologram-1991-text",
@@ -1713,7 +1713,7 @@
           "image_back": "img/cards/ML66/1991-92-Upper-Deck-156-Mario-LemieuxBk.jpg",
           "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/4896/cid/11277860/1991-92-Upper-Deck-156-Mario-Lemieux",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true
         },
         {
           "id": "ml-1991-92-upper-deck-611-hologram-1992-diamond",
@@ -1830,7 +1830,7 @@
           "image_front": "img/cards/ML66/1991-92-Upper-Deck-French-156-Mario-LemieuxFr.jpg",
           "image_back": "img/cards/ML66/1991-92-Upper-Deck-French-156-Mario-LemieuxBk.jpg",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true
         },
         {
           "id": "ml-1991-92-ud-french-611-hologram-1992-diamond",

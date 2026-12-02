@@ -7689,7 +7689,8 @@
               "image_back": "img/cards/ML66/2003-04-Be-a-Player-Memorabilia---Brush-with-Greatness-1-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 7.50
             },
             {
               "id": "ml-2003-04-be-a-player-memorabilia-brush-with-greatness-nno",
@@ -8444,7 +8445,8 @@
               "image_back": "img/cards/ML66/2003-04-Pacific-Heads-Up---Retail-LTD-79-Mario-LemieuxBk.jpg",
               "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/51131/cid/1750814/2003-04-Pacific-Heads-Up-79-Mario-Lemieux",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 3.95
             }
           ]
         },
