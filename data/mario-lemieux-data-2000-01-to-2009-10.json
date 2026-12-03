@@ -1059,7 +1059,7 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "price": 3.25,
-              "inCollection": true
+              "inCollection": false
             },
             {
               "id": "ml-2000-01-topps-mario-lemieux-reprints-19",

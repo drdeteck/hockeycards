@@ -1139,6 +1139,28 @@
           "tcdb_href": "",
           "team": "Pittsburgh Penguins"
         }
+      ],
+      "subsets": [
+        {
+          "set_key": "2012-13-upper-deck-artifacts-sapphire",
+          "set_name": "Sapphire",
+          "set_display_name": "2012-13 Upper Deck Artifacts - Sapphire",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2012-13-upper-deck-artifacts-sapphire-56",
+              "base_number": "56",
+              "orientation_front": "portrait",
+              "orientation_back": "landscape",
+              "image_front": "img/cards/ML66/2012-13-Upper-Deck-Artifacts---Sapphire-56-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2012-13-Upper-Deck-Artifacts---Sapphire-56-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 85,
+              "inCollection": false
+            }
+          ]
+        }
       ]
     },
     "2012-13-upper-deck-black-diamond": {
@@ -1173,6 +1195,28 @@
           "team": "Pittsburgh Penguins",
           "inCollection": true,
           "price": 11
+        }
+      ],
+      "subsets": [
+        {
+          "set_key": "2012-13-upper-deck-black-diamond-ruby",
+          "set_name": "Ruby",
+          "set_display_name": "2012-13 Upper Deck Black Diamond - Ruby",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2012-13-upper-deck-black-diamond-ruby-217",
+              "base_number": "217",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2012-13-Upper-Deck-Black-Diamond---Ruby-217-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2012-13-Upper-Deck-Black-Diamond---Ruby-217-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 100,
+              "inCollection": false
+            }
+          ]
         }
       ]
     },
@@ -2490,6 +2534,58 @@
               "image_back": "img/cards/ML66/2014-15-SPx---Retro-55-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        }
+      ]
+    },
+    "2014-15-ultra": {
+      "set_key": "2014-15-ultra",
+      "set_name": "Ultra",
+      "set_year_label": "2014-15",
+      "set_year_start": 2014,
+      "set_year_end": 2015,
+      "set_display_name": "2014-15 Ultra",
+      "set_tcdb_href": "",
+      "cards": [],
+      "subsets": [
+        {
+          "set_key": "2014-15-ultra-ex",
+          "set_name": "EX",
+          "set_display_name": "2014-15 Ultra - EX",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2014-15-ultra-ex-35",
+              "base_number": "35",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2014-15-Ultra---EX-35-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2014-15-Ultra---EX-35-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 299,
+              "inCollection": false
+            }
+          ]
+        },
+        {
+          "set_key": "2014-15-ultra-rule-76",
+          "set_name": "Rule 76",
+          "set_display_name": "2014-15 Ultra - Rule 76",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2014-15-ultra-rule-76-fo-2",
+              "base_number": "FO-2",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2014-15-Ultra---Rule-76-FO-2-Wayne-Gretzky--Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2014-15-Ultra---Rule-76-FO-2-Wayne-Gretzky--Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "variant_note": "w/ Wayne Gretzky",
               "inCollection": false
             }
           ]
@@ -4015,6 +4111,57 @@
               "team": "Pittsburgh Penguins",
               "inCollection": true,
               "price": 1.68
+            }
+          ]
+        }
+      ]
+    },
+    "2016-17-sp-game-used": {
+      "set_key": "2016-17-sp-game-used",
+      "set_name": "SP Game Used",
+      "set_year_label": "2016-17",
+      "set_year_start": 2016,
+      "set_year_end": 2017,
+      "set_display_name": "2016-17 SP Game Used",
+      "set_tcdb_href": "",
+      "cards": [],
+      "subsets": [
+        {
+          "set_key": "2016-17-sp-game-used-purple",
+          "set_name": "Purple",
+          "set_display_name": "2016-17 SP Game Used - Purple",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2016-17-sp-game-used-purple-97",
+              "base_number": "97",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2016-17-SP-Game-Used---Purple-97-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2016-17-SP-Game-Used---Purple-97-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        },
+        {
+          "set_key": "2016-17-sp-game-used-rainbow-player-age",
+          "set_name": "Rainbow Player Age",
+          "set_display_name": "2016-17 SP Game Used - Rainbow Player Age",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2016-17-sp-game-used-rainbow-player-age-97",
+              "base_number": "97",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2016-17-SP-Game-Used---Rainbow-Player-Age-97-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2016-17-SP-Game-Used---Rainbow-Player-Age-97-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 251,
+              "inCollection": false
             }
           ]
         }

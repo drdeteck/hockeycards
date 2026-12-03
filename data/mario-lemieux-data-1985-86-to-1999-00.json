@@ -8896,7 +8896,9 @@
               "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/5266/cid/1603638/1996-97-Flair-B78-Mario-Lemieux",
               "team": "Pittsburgh Penguins",
               "inCollection": false,
+              "serial_total": 250,
               "is_image_placeholder": true,
+              "excludeFromBinder": true,
               "price": 400
             }
           ],
