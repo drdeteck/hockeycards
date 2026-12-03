@@ -4081,6 +4081,25 @@
               "price": 35.00
             }
           ]
+        },
+        {
+          "set_key": "2016-17-upper-deck-ceremonial-puck-drop",
+          "set_name": "Ceremonial Puck Drop",
+          "set_display_name": "2016-17 Upper Deck - Ceremonial Puck Drop",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2016-17-upper-deck-ceremonial-puck-drop-cpd-1",
+              "base_number": "CPD-1",
+              "orientation_front": "landscape",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2016-17-Upper-Deck---Ceremonial-Puck-Drop-CPD-1-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2016-17-Upper-Deck---Ceremonial-Puck-Drop-CPD-1-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
         }
       ]
     },
@@ -4164,6 +4183,29 @@
               "inCollection": false
             }
           ]
+        }
+      ]
+    },
+    "2016-17-spx": {
+      "set_key": "2016-17-spx",
+      "set_name": "SPx",
+      "set_year_label": "2016-17",
+      "set_year_start": 2016,
+      "set_year_end": 2017,
+      "set_display_name": "2016-17 SPx",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2016-17-spx-35",
+          "base_number": "35",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2016-17-SPx-35-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2016-17-SPx-35-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "serial_total": 149,
+          "inCollection": false
         }
       ]
     },
@@ -4645,6 +4687,49 @@
               "price": 4.00
             }
           ]
+        },
+        {
+          "set_key": "2017-18-upper-deck-ceremonial-puck-drop",
+          "set_name": "Ceremonial Puck Drop",
+          "set_display_name": "2017-18 Upper Deck - Ceremonial Puck Drop",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2017-18-upper-deck-ceremonial-puck-drop-cpd-11",
+              "base_number": "CPD-11",
+              "orientation_front": "landscape",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2017-18-Upper-Deck---Ceremonial-Puck-Drop-CPD-11-Mario-Lemieux--Steve-YzermanFr.jpg",
+              "image_back": "img/cards/ML66/2017-18-Upper-Deck---Ceremonial-Puck-Drop-CPD-11-Mario-Lemieux--Steve-YzermanBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "variant_note": "w/ Steve Yzerman",
+              "inCollection": false
+            }
+          ]
+        }
+      ]
+    },
+    "2017-18-upper-deck-collector-care": {
+      "set_key": "2017-18-upper-deck-collector-care",
+      "set_name": "Upper Deck Collector Care",
+      "set_year_label": "2017-18",
+      "set_year_start": 2017,
+      "set_year_end": 2018,
+      "set_display_name": "2017-18 Upper Deck Collector Care",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2017-18-upper-deck-collector-care-66",
+          "base_number": "66",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2017-18-Upper-Deck-Collector-Care-66-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2017-18-Upper-Deck-Collector-Care-66-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "variant_note": "Legend",
+          "inCollection": false
         }
       ]
     },
@@ -4949,7 +5034,7 @@
       "set_year_start": 2018,
       "set_year_end": 2019,
       "set_display_name": "2018-19 O-Pee-Chee Coast to Coast",
-      "set_tcdb_href": "",
+      "set_tcdb_href": "https://www.tcdb.com/ViewSet.cfm/sid/201425/2018-19-O-Pee-Chee-Coast-to-Coast",
       "cards": [
         {
           "id": "ml-2018-19-o-pee-chee-coast-to-coast-195",
@@ -5135,6 +5220,109 @@
               "inCollection": false
             }
           ]
+        },
+        {
+          "set_key": "2018-19-o-pee-chee-platinum-arctic-freeze",
+          "set_name": "Arctic Freeze",
+          "set_display_name": "2018-19 O-Pee-Chee Platinum - Arctic Freeze",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2018-19-o-pee-chee-platinum-arctic-freeze-144",
+              "base_number": "144",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2018-19-O-Pee-Chee-Platinum---Arctic-Freeze-144-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2018-19-O-Pee-Chee-Platinum---Arctic-Freeze-144-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 79,
+              "inCollection": false
+            }
+          ]
+        },
+        {
+          "set_key": "2018-19-o-pee-chee-platinum-red-prism",
+          "set_name": "Red Prism",
+          "set_display_name": "2018-19 O-Pee-Chee Platinum - Red Prism",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2018-19-o-pee-chee-platinum-red-prism-144",
+              "base_number": "144",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2018-19-O-Pee-Chee-Platinum---Red-Prism-144-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2018-19-O-Pee-Chee-Platinum---Red-Prism-144-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 199,
+              "inCollection": false
+            }
+          ]
+        }
+      ]
+    },
+    "2018-19-sp-game-used": {
+      "set_key": "2018-19-sp-game-used",
+      "set_name": "SP Game Used",
+      "set_year_label": "2018-19",
+      "set_year_start": 2018,
+      "set_year_end": 2019,
+      "set_display_name": "2018-19 SP Game Used",
+      "set_tcdb_href": "",
+      "cards": [],
+      "subsets": [
+        {
+          "set_key": "2018-19-sp-game-used-orange-rainbow",
+          "set_name": "Orange Rainbow",
+          "set_display_name": "2018-19 SP Game Used - Orange Rainbow",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2018-19-sp-game-used-orange-rainbow-90",
+              "base_number": "90",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2018-19-SP-Game-Used---Orange-Rainbow-90-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2018-19-SP-Game-Used---Orange-Rainbow-90-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 299,
+              "inCollection": false
+            }
+          ]
+        }
+      ]
+    },
+    "2018-19-upper-deck": {
+      "set_key": "2018-19-upper-deck",
+      "set_name": "Upper Deck",
+      "set_year_label": "2018-19",
+      "set_year_start": 2018,
+      "set_year_end": 2019,
+      "set_display_name": "2018-19 Upper Deck",
+      "set_tcdb_href": "",
+      "cards": [],
+      "subsets": [
+        {
+          "set_key": "2018-19-upper-deck-ud-canvas",
+          "set_name": "UD Canvas",
+          "set_display_name": "2018-19 Upper Deck - UD Canvas",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2018-19-upper-deck-ud-canvas-c249",
+              "base_number": "C249",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2018-19-Upper-Deck---UD-Canvas-C249-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2018-19-Upper-Deck---UD-Canvas-C249-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
         }
       ]
     },
@@ -5183,6 +5371,69 @@
         }
       ]
     },
+    "2018-19-upper-deck-chronology": {
+      "set_key": "2018-19-upper-deck-chronology",
+      "set_name": "Upper Deck Chronology",
+      "set_year_label": "2018-19",
+      "set_year_start": 2018,
+      "set_year_end": 2019,
+      "set_display_name": "2018-19 Upper Deck Chronology",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2018-19-upper-deck-chronology-66",
+          "base_number": "66",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2018-19-Upper-Deck-Chronology-66-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2018-19-Upper-Deck-Chronology-66-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "serial_total": 222,
+          "inCollection": false
+        }
+      ],
+      "subsets": [
+        {
+          "set_key": "2018-19-upper-deck-chronology-0-celsius",
+          "set_name": "0 Celsius",
+          "set_display_name": "2018-19 Upper Deck Chronology - 0 Celsius",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2018-19-upper-deck-chronology-0-celsius-0c-40",
+              "base_number": "0C-40",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2018-19-Upper-Deck-Chronology---0-Celsius-0C-40-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2018-19-Upper-Deck-Chronology---0-Celsius-0C-40-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        },
+        {
+          "set_key": "2018-19-upper-deck-chronology-time-capsules-rip-cards",
+          "set_name": "Time Capsules Rip Cards",
+          "set_display_name": "2018-19 Upper Deck Chronology - Time Capsules Rip Cards",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2018-19-upper-deck-chronology-time-capsules-rip-cards-tc-27",
+              "base_number": "TC-27",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2018-19-Upper-Deck-Chronology---Time-Capsules-Rip-Cards-TC-27-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2018-19-Upper-Deck-Chronology---Time-Capsules-Rip-Cards-TC-27-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        }
+      ]
+    },
     "2018-19-upper-deck-synergy": {
       "set_key": "2018-19-upper-deck-synergy",
       "set_name": "Upper Deck Synergy",
@@ -5210,6 +5461,26 @@
               "team": "Pittsburgh Penguins",
               "inCollection": true,
               "price": 2.95
+            }
+          ]
+        },
+        {
+          "set_key": "2018-19-upper-deck-synergy-postseason-perfection-green",
+          "set_name": "Postseason Perfection Green",
+          "set_display_name": "2018-19 Upper Deck Synergy - Postseason Perfection Green",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2018-19-upper-deck-synergy-postseason-perfection-green-ps2",
+              "base_number": "PS-2",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2018-19-Upper-Deck-Synergy---Postseason-Perfection-Green-PS-2-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2018-19-Upper-Deck-Synergy---Postseason-Perfection-Green-PS-2-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 199,
+              "inCollection": false
             }
           ]
         }
@@ -5459,6 +5730,29 @@
               "price": 9.50
             }
           ]
+        }
+      ]
+    },
+    "2019-20-upper-deck-ultimate-collection": {
+      "set_key": "2019-20-upper-deck-ultimate-collection",
+      "set_name": "Upper Deck Ultimate Collection",
+      "set_year_label": "2019-20",
+      "set_year_start": 2019,
+      "set_year_end": 2020,
+      "set_display_name": "2019-20 Upper Deck Ultimate Collection",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2019-20-upper-deck-ultimate-collection-90",
+          "base_number": "90",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2019-20-Upper-Deck-Ultimate-Collection-90-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2019-20-Upper-Deck-Ultimate-Collection-90-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "serial_total": 99,
+          "inCollection": false
         }
       ]
     },
@@ -9386,6 +9680,28 @@
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
           "inCollection": false
+        }
+      ],
+      "subsets": [
+        {
+          "set_key": "2018-19-upper-deck-black-diamond-diamond-might",
+          "set_name": "Diamond Might",
+          "set_display_name": "2018-19 Upper Deck Black Diamond - Diamond Might",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2018-19-upper-deck-black-diamond-diamond-might-dm-ml",
+              "base_number": "DM-ML",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "img/cards/ML66/2018-19-Upper-Deck-Black-Diamond---Diamond-Might-DM-ML-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2018-19-Upper-Deck-Black-Diamond---Diamond-Might-DM-ML-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 99,
+              "inCollection": false
+            }
+          ]
         }
       ]
     },
