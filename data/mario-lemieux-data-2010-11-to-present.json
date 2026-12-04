@@ -5628,6 +5628,26 @@
               "serial_total": 275
             }
           ]
+        },
+        {
+          "set_key": "2019-20-sp-game-used-orange-rainbow",
+          "set_name": "Orange Rainbow",
+          "set_display_name": "2019-20 SP Game Used - Orange Rainbow",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2019-20-sp-game-used-orange-rainbow-70",
+              "base_number": "70",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2019-20-SP-Game-Used---Orange-Rainbow-70-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2019-20-SP-Game-Used---Orange-Rainbow-70-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 117,
+              "inCollection": false
+            }
+          ]
         }
       ]
     },
@@ -5938,6 +5958,45 @@
               "price": 8
             }
           ]
+        },
+        {
+          "set_key": "2020-21-sp-signature-edition-legends-all-time-future-watch-clear-cut-acetate",
+          "set_name": "All-Time Future Watch Clear Cut Acetate",
+          "set_display_name": "2020-21 SP Signature Edition Legends - All-Time Future Watch Clear Cut Acetate",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2020-21-sp-signature-edition-legends-all-time-future-watch-clear-cut-acetate-448",
+              "base_number": "448",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2020-21-SP-Signature-Edition-Legends---All-Time-Future-Watch-Clear-Cut-Acetate-448-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2020-21-SP-Signature-Edition-Legends---All-Time-Future-Watch-Clear-Cut-Acetate-448-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        },
+        {
+          "set_key": "2020-21-sp-signature-edition-legends-evolve-gold-foil",
+          "set_name": "Evolve Gold Foil",
+          "set_display_name": "2020-21 SP Signature Edition Legends - Evolve Gold Foil",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2020-21-sp-signature-edition-legends-evolve-gold-foil-e17",
+              "base_number": "E-17",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "img/cards/ML66/2020-21-SP-Signature-Edition-Legends---Evolve-Gold-Foil-E-17-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2020-21-SP-Signature-Edition-Legends---Evolve-Gold-Foil-E-17-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 99,
+              "inCollection": false
+            }
+          ]
         }
       ]
     },
@@ -5964,6 +6023,37 @@
         }
       ],
       "subsets": []
+    },
+    "2020-21-upper-deck": {
+      "set_key": "2020-21-upper-deck",
+      "set_name": "Upper Deck",
+      "set_year_label": "2020-21",
+      "set_year_start": 2020,
+      "set_year_end": 2021,
+      "set_display_name": "2020-21 Upper Deck",
+      "set_tcdb_href": "",
+      "cards": [],
+      "subsets": [
+        {
+          "set_key": "2020-21-upper-deck-hologrfx-ionix",
+          "set_name": "HoloGrFx Ionix",
+          "set_display_name": "2020-21 Upper Deck - HoloGrFx Ionix",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2020-21-upper-deck-hologrfx-ionix-ih-4",
+              "base_number": "IH-4",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2020-21-Upper-Deck---HoloGrFx-Ionix-IH-4-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2020-21-Upper-Deck---HoloGrFx-Ionix-IH-4-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        }
+      ]
     },
     "2020-21-upper-deck-black-diamond": {
       "set_key": "2020-21-upper-deck-black-diamond",
@@ -6029,6 +6119,27 @@
               "team": "Pittsburgh Penguins",
               "inCollection": true,
               "price": 4.50
+            }
+          ]
+        },
+        {
+          "set_key": "2020-21-upper-deck-stature-red",
+          "set_name": "Red",
+          "set_display_name": "2020-21 Upper Deck Stature - Red",
+          "set_type": "parallel",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2020-21-upper-deck-stature-red-90",
+              "base_number": "90",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2020-21-Upper-Deck-Stature---Red-90-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2020-21-Upper-Deck-Stature---Red-90-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 85,
+              "inCollection": false
             }
           ]
         }

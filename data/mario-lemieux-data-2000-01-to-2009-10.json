@@ -10677,6 +10677,30 @@
               "serial_total": 499
             }
           ]
+        },
+        {
+          "set_key": "2005-06-spx-winning-combos",
+          "set_name": "Winning Combos",
+          "set_display_name": "Winning Combos",
+          "cards": [
+            {
+              "id": "ml-2005-06-spx-winning-combos-wc-lf",
+              "base_number": "WC-LF",
+              "card_type": "memorabilia",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "variant_note": "w/ John LeClair",
+              "serial_total": 350,
+              "inCollection": true,
+              "price": 33.00,
+              "excludeFromBinder": true,
+              "isMemorabilia": true
+            }
+          ]
         }
       ]
     },
