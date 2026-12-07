@@ -7094,32 +7094,53 @@
         }
       ]
     },
-    "2022-23-upper-deck-ultimate-collection-blue": {
-      "set_key": "2022-23-upper-deck-ultimate-collection-blue",
-      "set_name": "Upper Deck Ultimate Collection - Blue",
+    "2022-23-upper-deck-ultimate-collection": {
+      "set_key": "2022-23-upper-deck-ultimate-collection",
+      "set_name": "Upper Deck Ultimate Collection",
       "set_year_label": "2022-23",
       "set_year_start": 2022,
       "set_year_end": 2023,
-      "set_display_name": "2022-23 Upper Deck Ultimate Collection - Blue",
+      "set_display_name": "2022-23 Upper Deck Ultimate Collection",
       "set_tcdb_href": "",
       "cards": [
         {
-          "id": "ml-2022-23-upper-deck-ultimate-collection-blue-100",
+          "id": "ml-2022-23-upper-deck-ultimate-collection-100",
           "base_number": "100",
-          "serial_total": 99,
           "orientation_front": "portrait",
           "orientation_back": "portrait",
           "image_front": "img/cards/ML66/2022-23-Upper-Deck-Ultimate-Collection-100-Mario-LemieuxFr.jpg",
           "image_back": "img/cards/ML66/2022-23-Upper-Deck-Ultimate-Collection-100-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": true,
-          "price": 15.50,
-          "excludeFromBinder": true,
-          "isTooThickForBinder": true
+          "serial_total": 149,
+          "inCollection": true
         }
       ],
-      "subsets": []
+      "subsets": [
+        {
+          "set_key": "2022-23-upper-deck-ultimate-collection-blue",
+          "set_name": "Blue",
+          "set_display_name": "2022-23 Upper Deck Ultimate Collection - Blue",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2022-23-upper-deck-ultimate-collection-blue-100",
+              "base_number": "100",
+              "serial_total": 99,
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2022-23-Upper-Deck-Ultimate-Collection---Blue-100-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2022-23-Upper-Deck-Ultimate-Collection---Blue-100-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": true,
+              "price": 15.50,
+              "excludeFromBinder": true,
+              "isTooThickForBinder": true
+            }
+          ]
+        }
+      ]
     },
     "2023-24-parkhurst-champions": {
       "set_key": "2023-24-parkhurst-champions",
