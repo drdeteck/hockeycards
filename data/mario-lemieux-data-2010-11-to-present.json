@@ -1860,6 +1860,28 @@
           "inCollection": true,
           "price": 1.89
         }
+      ],
+      "subsets": [
+        {
+          "set_key": "2013-14-upper-deck-artifacts-ruby",
+          "set_name": "Ruby",
+          "set_display_name": "2013-14 Upper Deck Artifacts - Ruby",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2013-14-upper-deck-artifacts-ruby-54",
+              "base_number": "54",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 399,
+              "inCollection": false
+            }
+          ]
+        }
       ]
     },
     "2013-14-upper-deck-black-diamond": {
@@ -8456,7 +8478,8 @@
               "image_back": "img/cards/ML66/2024-25-Upper-Deck-Stature---Green-30-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 4.25
             }
           ]
         },
@@ -8739,7 +8762,29 @@
           "inCollection": true
         }
       ],
-      "subsets": []
+      "subsets": [
+        {
+          "set_key": "2025-26-upper-deck-stature-green",
+          "set_name": "Green",
+          "set_display_name": "2025-26 Upper Deck Stature - Green",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2025-26-upper-deck-stature-green-52",
+              "base_number": "52",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 375,
+              "inCollection": true,
+              "price": 8.00
+            }
+          ]
+        }
+      ]
     },
     "2025-26-upper-deck-tim-hortons-team-canada": {
       "set_key": "2025-26-upper-deck-tim-hortons-team-canada",
@@ -9720,8 +9765,30 @@
           "image_back": "img/cards/ML66/2017-18-SPx-21-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": true,
-          "price": 23
+          "inCollection": false
+        }
+      ],
+      "subsets": [
+        {
+          "set_key": "2017-18-spx-spectrum",
+          "set_name": "Spectrum",
+          "set_display_name": "2017-18 SPx - Spectrum",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2017-18-spx-spectrum-21",
+              "base_number": "21",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2017-18-SPx---Spectrum-21-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2017-18-SPx---Spectrum-21-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 66,
+              "inCollection": true,
+              "price": 23
+            }
+          ]
         }
       ]
     },
