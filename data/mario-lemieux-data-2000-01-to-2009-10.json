@@ -421,7 +421,8 @@
           "image_back": "img/cards/ML66/2000-01-Pacific-Crown-Royale-87-Mario-LemieuxBk.png",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true,
+          "price": 2.00
         }
       ],
       "subsets": [
@@ -637,6 +638,28 @@
         }
       ],
       "subsets": [
+        {
+          "set_key": "2000-01-pacific-private-stock-titanium-red",
+          "set_name": "Red",
+          "set_display_name": "2000-01 Pacific Private Stock Titanium - Red",
+          "set_type": "parallel",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2000-01-pacific-private-stock-titanium-red-77",
+              "base_number": "77",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 299,
+              "inCollection": true,
+              "price": 5.00
+            }
+          ]
+        },
         {
           "set_key": "2000-01-pacific-private-stock-titanium-3-star-selections",
           "set_name": "3-Star Selections",
