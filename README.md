@@ -26,6 +26,7 @@ A static single-page web application for browsing a personal hockey card collect
 - **TCDB links** — direct links to the [Trading Card Database](https://www.tcdb.com) for each set and card
 - **Brand logos** — SVG logos for Upper Deck and Pinnacle inline in the page (no external image requests)
 - **Responsive layout** — mobile-friendly card grid via Bootstrap 4
+- **UD Hologram Guide** (`90holograms.html`) — stand-alone field guide to the back-hologram variations on 1990-91 to 1992-93 Upper Deck, with photos of each hologram
 
 ---
 
@@ -50,6 +51,7 @@ All dependencies are loaded from public CDNs. There is **no build system, no npm
 hockeycards/
 ├── index.html              # Single HTML shell — markup, Knockout templates, SVG icons
 ├── app.js                  # DataViewModel (Knockout) + routing + data helpers
+├── 90holograms.html        # Stand-alone UD hologram variation guide (inline CSS/JS)
 ├── data/
 │   ├── mcdonalds-data.json     # McDonald's sets
 │   ├── mario-lemieux-data-1985-86-to-1999-00.json # Mario Lemieux cards (1985-86 to 1999-00)
@@ -58,11 +60,12 @@ hockeycards/
 │   ├── 96-97-cc-data.json      # 1996-97 Collector's Choice
 │   └── single-cards.json       # Singles
 ├── img/
-│   └── cards/
-│       ├── McD91-92/       # Card images for each McDonald's set
-│       ├── McD92-93/
-│       ├── …
-│       └── ML66/           # Mario Lemieux card images
+│   ├── cards/
+│   │   ├── McD91-92/       # Card images for each McDonald's set
+│   │   ├── McD92-93/
+│   │   ├── …
+│   │   └── ML66/           # Mario Lemieux card images
+│   └── holograms/          # Hologram photos for 90holograms.html
 ├── styles/
 │   ├── style.css           # Global variables, body, header, footer
 │   ├── card-grid.css       # Thumbnail grid layout

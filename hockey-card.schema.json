@@ -442,6 +442,13 @@
                     "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
                     "description": "Optional lowercase slug for a physical variation of the same card number (e.g. \"hologram-1990-hockey\"). Each variation is its own card entry, and the slug is appended to the card id (\"ml-1990-91-upper-deck-59-hologram-1990-hockey\") and route key (\"59-hologram-1990-hockey\")."
                 },
+                "variant_status": {
+                    "type": "string",
+                    "enum": [
+                        "unconfirmed"
+                    ],
+                    "description": "Optional. \"unconfirmed\" marks a card_variation that is listed but not confirmed to exist (e.g. a hologram reported but never seen on that card)."
+                },
                 "_parent_key": {
                     "type": "string",
                     "description": "Optional parent set identifier stored on legacy card records."

@@ -812,6 +812,7 @@ function DataViewModel() {
             orientation_back: row.orientation_back || row.orientation_front || defaultOrientation,
             variant_note: row.variant_note || null,
             card_variation: row.card_variation || null,
+            variant_status: row.variant_status || null,
             set_name: setName,
             set_variation: setVariation || null,
             set_year_label: yearLabel,
@@ -1146,11 +1147,16 @@ function DataViewModel() {
     };
 
     // "hologram-1990-hockey" -> "Hologram 1990 Hockey"
+    // A variant_status of "unconfirmed" appends ", unconfirmed".
     self.FormatCardVariation = function (card) {
         var variation = (card && card.card_variation) || '';
-        return variation.split('-').filter(Boolean).map(function (part) {
+        var label = variation.split('-').filter(Boolean).map(function (part) {
             return part.charAt(0).toUpperCase() + part.slice(1);
         }).join(' ');
+        if (label && card.variant_status === 'unconfirmed') {
+            label += ', unconfirmed';
+        }
+        return label;
     };
 
     self.FindCardInData = function (collectionOrSubsetKey, cardKey) {

@@ -193,6 +193,7 @@ Mario Lemieux set keys have **no prefix** (e.g. `"1985-86-o-pee-chee"`), not `"m
 - `base_number` — canonical card identifier used in URLs and data lookups
 - `image_front` / `image_back` — relative paths from repo root; empty string if image not yet added
 - `card_variation` — rare. Use only when the same card number exists in several physical variations that are tracked separately (today: back holograms on 1990-91, 1991-92 and 1992-93 Upper Deck base, English and French). Each variation is its own card entry with the same `base_number`, and the slug is appended to the `id` (`ml-1990-91-upper-deck-59-hologram-1990-hockey`) and to the card route (`#1990-91-upper-deck/59-hologram-1990-hockey`). A route with only the number opens the first variation. Variations may share the same images. Hologram slugs in use: `hologram-1990-hockey`, `hologram-1990-comic`, `hologram-1990-baseball`, `hologram-1991-text`, `hologram-1992-diamond`, `hologram-1993-text`.
+- `variant_status` — optional, rare. Set to `"unconfirmed"` on a `card_variation` entry that is listed but not confirmed to exist (today: 1990-91 Upper Deck French #59, #144, #305 `hologram-1990-baseball`). The app appends ", unconfirmed" to the variation label.
 - `serial_total` — use for serial-numbered cards (e.g. `/299`) and set it to the plain integer run size. Do **not** use `variant_note` or `serial_number` for serial numbers — there is no tracking of the specific numbered copy pulled (e.g. "1541/1996"), only the run size.
 
 ---

@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Upper Deck Hologram Variations 1990–1993 · Mario Lemieux</title>
+  <meta name="description"
+    content="Field guide to the hologram variations found on the back of 1990-91, 1991-92 and 1992-93 Upper Deck hockey cards.">
+  <meta name="theme-color" content="#243847">
+  <link rel="icon" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,300&display=swap"
+    rel="stylesheet">
+  <style>
+    /* Palette mirrors styles/style.css of the main collection site */
+    :root {
+      --text: #16161D;
+      --muted: #5C7A8F;
+      --bg: #F5F6F7;
+      --panel: #fff;
+      --header: #142C41;
+      --app: #243847;
+      --pale: #8FA8BC;
+      --blue: #5C7A8F;
+      --dark-blue: #3A5266;
+      --line: #dde3e8;
+      --soft: #eef2f5;
+      --own: #1d8a4b;
+      --own-bg: #e3f3e9;
+      --miss: #b3261e;
+      --miss-bg: #fbeceb;
+      --unk: #8a5a00;
+      --unk-bg: #fff4dc;
+      --na: #c9d2d9;
+      --fr: #3d3a57;
+      --fr-bg: #ebe9f5;
+      --holo: linear-gradient(100deg, #ff6b9d, #ffd36b 25%, #6bffb8 50%, #6bc8ff 75%, #c36bff);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #e3ebf2;
+        --muted: #8fa8bc;
+        --bg: #121c26;
+        --panel: #17232f;
+        --header: #101c29;
+        --app: #0b141d;
+        --line: #26384a;
+        --soft: #1d2b39;
+        --own: #3cc274;
+        --own-bg: #16301f;
+        --miss: #f07a72;
+        --miss-bg: #34191a;
+        --unk: #f0b84a;
+        --unk-bg: #33280f;
+        --na: #33475a;
+        --fr: #b8b2e6;
+        --fr-bg: #2a2840;
+      }
+    }
+
+    :root {
+      color-scheme: light dark;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 64px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.5 Lato, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* ---------- header ---------- */
+    .top {
+      background: var(--header);
+      color: #f8f9fa;
+    }
+
+    .top-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 26px 18px 22px;
+      display: flex;
+      gap: 18px;
+      align-items: flex-end;
+      flex-wrap: wrap;
+    }
+
+    .back {
+      font-size: 12px;
+      color: var(--pale);
+      opacity: .6;
+      text-decoration: none;
+      display: inline-block;
+      margin-bottom: 12px;
+      transition: opacity .15s ease;
+    }
+
+    .back:hover {
+      opacity: 1;
+    }
+
+    h1 {
+      margin: 2px 0 6px;
+      font-size: 34px;
+      line-height: 1.05;
+      font-weight: 900;
+      letter-spacing: -.3px;
+    }
+
+    h1 .shine {
+      background: var(--holo);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .lede {
+      margin: 0;
+      max-width: 640px;
+      color: #c9d6e0;
+      font-weight: 300;
+      font-size: 17px;
+    }
+
+    nav.years {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: var(--app);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, .15);
+    }
+
+    nav.years .inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 18px;
+      display: flex;
+      gap: 4px;
+      overflow-x: auto;
+    }
+
+    nav.years a {
+      color: #c9d6e0;
+      text-decoration: none;
+      padding: 13px 14px 11px;
+      font-weight: 700;
+      font-size: 14px;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+    }
+
+    nav.years a:hover {
+      color: #fff;
+    }
+
+    nav.years a.active {
+      color: #fff;
+      border-bottom-image: var(--holo) 1;
+      border-bottom-style: solid;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px 18px 48px;
+    }
+
+    /* ---------- year section ---------- */
+    section.year {
+      margin-bottom: 48px;
+    }
+
+    .year-head {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-bottom: 2px solid var(--line);
+      padding-bottom: 8px;
+      margin-bottom: 16px;
+    }
+
+    .year-head h2 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 900;
+    }
+
+    .year-head .meta {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .year-intro {
+      margin: -6px 0 16px;
+      color: var(--muted);
+      max-width: 760px;
+    }
+
+    h3.sub {
+      font-size: 12px;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 26px 0 10px;
+    }
+
+    /* hologram cards */
+    .holos {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 14px;
+    }
+
+    .holo {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .holo .stage {
+      position: relative;
+      aspect-ratio: 3 / 2;
+      background: #0e1116;
+      cursor: zoom-in;
+    }
+
+    .holo .stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      padding: 10px;
+    }
+
+    .holo .stage .count {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      font-size: 11px;
+      color: #fff;
+      background: rgba(0, 0, 0, .55);
+      border-radius: 999px;
+      padding: 2px 8px;
+    }
+
+    .holo .nophoto {
+      aspect-ratio: 3 / 2;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+      background: repeating-linear-gradient(135deg, var(--soft) 0 10px, transparent 10px 20px);
+      cursor: default;
+    }
+
+    .holo .nophoto span {
+      background: var(--panel);
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px dashed var(--line);
+    }
+
+    .thumbs {
+      display: flex;
+      gap: 6px;
+      padding: 8px 10px 0;
+    }
+
+    .thumbs button {
+      padding: 0;
+      border: 2px solid transparent;
+      border-radius: 6px;
+      overflow: hidden;
+      width: 52px;
+      height: 35px;
+      cursor: pointer;
+      background: #0e1116;
+    }
+
+    .thumbs button.on {
+      border-color: var(--blue);
+    }
+
+    .thumbs img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .holo .body {
+      padding: 10px 14px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .holo h4 {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .holo h4 .yr {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      color: #fff;
+      background: var(--app);
+    }
+
+    .holo .aka {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: -4px;
+    }
+
+    .holo .desc {
+      margin: 0;
+      font-size: 15px;
+    }
+
+
+    /* lightbox */
+    dialog {
+      border: 0;
+      padding: 0;
+      background: transparent;
+      max-width: 96vw;
+      max-height: 96vh;
+    }
+
+    dialog::backdrop {
+      background: rgba(6, 10, 14, .88);
+    }
+
+    .lb {
+      position: relative;
+      color: #fff;
+      text-align: center;
+    }
+
+    .lb img {
+      max-width: 92vw;
+      max-height: 80vh;
+      border-radius: 10px;
+      margin: 0 auto;
+      image-rendering: auto;
+    }
+
+    .lb .cap {
+      margin-top: 10px;
+      font-size: 15px;
+    }
+
+    .lb button {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255, 255, 255, .15);
+      color: #fff;
+      border: 0;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    .lb .prev {
+      left: -8px;
+    }
+
+    .lb .next {
+      right: -8px;
+    }
+
+    .lb .close {
+      top: -6px;
+      right: -6px;
+      transform: none;
+      width: 36px;
+      height: 36px;
+      font-size: 18px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 10px 18px 40px;
+    }
+
+    footer a {
+      color: var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="top">
+    <div class="top-inner">
+      <div>
+        <a class="back" href="./">← Phil's Hockey Cards Collection</a>
+        <h1><span class="shine">Hologram</span> Variations</h1>
+        <p class="lede">The same Upper Deck card can carry different holograms on its back. Here is how to tell them
+          apart for 1990-91, 1991-92 and 1992-93.</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="years" aria-label="Seasons">
+    <div class="inner" id="yearNav"></div>
+  </nav>
+
+  <main>
+    <div id="years"></div>
+  </main>
+
+  <footer>
+    Part of <a href="./">Phil's Hockey Cards Collection</a> · Photos by me, from my own cards
+  </footer>
+
+  <dialog id="lightbox">
+    <div class="lb">
+      <button class="close" aria-label="Close">✕</button>
+      <button class="prev" aria-label="Previous photo">‹</button>
+      <img id="lbImg" alt="">
+      <button class="next" aria-label="Next photo">›</button>
+      <div class="cap" id="lbCap"></div>
+    </div>
+  </dialog>
+
+  <script>
+    /* =====================================================================
+       CONFIG: edit this block to add photos, text or seasons.
+       - photos: 1–4 files in img/holograms/ (first one is the cover).
+       - id is the card_variation slug used in the data JSON.
+       ===================================================================== */
+    const IMG = 'img/holograms/';
+
+    const SEASONS = [
+      {
+        key: '1990-91', label: '1990-91 Upper Deck',
+        sets: [{ set_key: '1990-91-upper-deck', lang: 'EN' }, { set_key: '1990-91-upper-deck-french', lang: 'FR' }],
+        intro: 'Four holograms are known on the 1990-91 cards. Two are marked “90” and two are marked “91”.',
+        holograms: [
+          {
+            id: 'hologram-1990-hockey', name: 'Hockey Sticks', yr: '90', aka: '',
+            photos: ['1990-hockeysticks1.png', '1990-hockeysticks2.png', '1990-hockeysticks4.png', '1990-hockeysticks3.png'],
+            desc: 'Big “90”s almost half of the height. Two hockey sticks crossed. Most common hologram.'
+          },
+          {
+            id: 'hologram-1990-comic', name: 'Comic Ball', yr: '90', aka: 'a.k.a. “Carrots 🥕”',
+            photos: ['1990-carrots3.png', '1990-carrots2.png', '1990-carrots1.png'],
+            desc: 'Smaller “90”s under ⅓ of the height. Thight carrots alternate up and down. Uncommom hologram.'
+          },
+          {
+            id: 'hologram-1991-text', name: 'Text', yr: '91', aka: '',
+            photos: ['1990-text1.png', '1990-text2.png'],
+            desc: '3 rows of “UPPER DECK” clean lettering with a small “91  16”.'
+          },
+          {
+            id: 'hologram-1990-baseball', name: 'Baseball', yr: '91', aka: '',
+            photos: [],
+            desc: 'Baseball ball with “91”. I don\'t have one yet, so there is no photo.'
+          },
+        ],
+      },
+      {
+        key: '1991-92', label: '1991-92 Upper Deck',
+        sets: [{ set_key: '1991-92-upper-deck', lang: 'EN' }, { set_key: '1991-92-upper-deck-french', lang: 'FR' }],
+        intro: 'Two holograms are known on the 1991-92 cards. Text and Diamonds. They are very distinct from one another.',
+        holograms: [
+          {
+            id: 'hologram-1991-text', name: 'Text', yr: '91', aka: '',
+            photos: ['1991-text1.png'],
+            desc: 'Text only “UPPER DECK” lettering, with no shapes.'
+          },
+          {
+            id: 'hologram-1992-diamond', name: 'Diamond Logos', yr: '92', aka: '',
+            photos: ['1991-diamonds1.png'],
+            desc: 'Diamond shapes Upper Deck Logo, marked “92”.'
+          },
+        ],
+      },
+      {
+        key: '1992-93', label: '1992-93 Upper Deck',
+        sets: [{ set_key: '1992-93-upper-deck', lang: 'EN' }],
+        intro: 'Two holograms are known on the 1992-93 cards. Diamonds and Busy Text+Diamonds.',
+        holograms: [
+          {
+            id: 'hologram-1992-diamond', name: 'Diamond Logos', yr: '92', aka: '',
+            photos: ['1992-diamonds1.png'],
+            desc: 'Diamond shapes Upper Deck Logo, marked “93”. Ressemble a lot to the 92 version.'
+          },
+          {
+            id: 'hologram-1993-text', name: 'Text (+Diamonds)', yr: '93', aka: '',
+            photos: ['1992-text1.png', '1992-text2.png'],
+            desc: 'Very busy and tightly packed “UPPER DECK” lettering, marked “93” with background diamond logos.'
+          },
+        ],
+      },
+    ];
+    /* ===================================================================== */
+
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+    function render() {
+      const nav = document.getElementById('yearNav');
+      const root = document.getElementById('years');
+      nav.innerHTML = SEASONS.map(s => `<a href="#y${s.key}">${s.key}</a>`).join('');
+      root.innerHTML = SEASONS.map(renderSeason).join('');
+      wireGalleries();
+      wireNav();
+      if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
+    }
+
+    function renderSeason(s) {
+      const holos = s.holograms.map((h, hi) => {
+        const ph = h.photos.slice(0, 4);
+        const media = ph.length
+          ? `<div class="stage" data-season="${s.key}" data-h="${hi}" data-i="0" role="button" tabindex="0" aria-label="Enlarge ${esc(h.yr + ' ' + h.name)} photo">
+           <img src="${IMG + ph[0]}" alt="${esc(h.yr + ' ' + h.name)} hologram" loading="lazy">
+           ${ph.length > 1 ? `<span class="count">1 / ${ph.length}</span>` : ''}
+         </div>
+         ${ph.length > 1 ? `<div class="thumbs">${ph.map((p, i) => `<button class="${i ? '' : 'on'}" data-i="${i}" aria-label="Photo ${i + 1}"><img src="${IMG + p}" alt="" loading="lazy"></button>`).join('')}</div>` : ''}`
+          : `<div class="nophoto"><span>Photo coming</span></div>`;
+        return `<article class="holo" data-season="${s.key}" data-h="${hi}">
+      ${media}
+      <div class="body">
+        <h4><span class="yr">${esc(h.yr)}</span>${esc(h.name)}</h4>
+        ${h.aka ? `<div class="aka">${esc(h.aka)}</div>` : ''}
+        <p class="desc">${esc(h.desc)}</p>
+      </div>
+    </article>`;
+      }).join('');
+
+      const langs = s.sets.map(x => x.lang).join(' & ');
+      return `<section class="year" id="y${s.key}">
+    <div class="year-head">
+      <h2>${esc(s.label)}</h2>
+      <span class="meta">${s.holograms.length} holograms · ${langs}</span>
+    </div>
+    <p class="year-intro">${esc(s.intro)}</p>
+    <h3 class="sub">How to tell them apart</h3>
+    <div class="holos">${holos}</div>
+  </section>`;
+    }
+
+    /* ---------- galleries & lightbox ---------- */
+    const lb = document.getElementById('lightbox');
+    let lbState = null;
+    function holoOf(season, hi) { return SEASONS.find(s => s.key === season).holograms[hi]; }
+    function showLb() {
+      const h = holoOf(lbState.season, lbState.h);
+      const p = h.photos.slice(0, 4);
+      document.getElementById('lbImg').src = IMG + p[lbState.i];
+      document.getElementById('lbImg').alt = `${h.yr} ${h.name} hologram`;
+      document.getElementById('lbCap').textContent = `${lbState.season} · ${h.yr} ${h.name}` + (p.length > 1 ? ` · ${lbState.i + 1}/${p.length}` : '');
+      lb.querySelector('.prev').hidden = lb.querySelector('.next').hidden = p.length < 2;
+    }
+    function stepLb(d) { const n = holoOf(lbState.season, lbState.h).photos.slice(0, 4).length; lbState.i = (lbState.i + d + n) % n; showLb(); }
+    lb.querySelector('.prev').onclick = () => stepLb(-1);
+    lb.querySelector('.next').onclick = () => stepLb(1);
+    lb.querySelector('.close').onclick = () => lb.close();
+    lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+    document.addEventListener('keydown', e => { if (!lb.open) return; if (e.key === 'ArrowLeft') stepLb(-1); if (e.key === 'ArrowRight') stepLb(1); });
+
+    function wireGalleries() {
+      document.querySelectorAll('.holo').forEach(card => {
+        const stage = card.querySelector('.stage');
+        if (!stage) return;
+        const h = holoOf(card.dataset.season, +card.dataset.h);
+        const p = h.photos.slice(0, 4);
+        const setI = i => {
+          stage.dataset.i = i;
+          stage.querySelector('img').src = IMG + p[i];
+          const c = stage.querySelector('.count'); if (c) c.textContent = `${i + 1} / ${p.length}`;
+          card.querySelectorAll('.thumbs button').forEach((b, j) => b.classList.toggle('on', j === i));
+        };
+        card.querySelectorAll('.thumbs button').forEach(b => b.onclick = () => setI(+b.dataset.i));
+        const open = () => { lbState = { season: card.dataset.season, h: +card.dataset.h, i: +stage.dataset.i }; showLb(); lb.showModal(); };
+        stage.onclick = open;
+        stage.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };
+      });
+    }
+
+    function wireNav() {
+      const links = [...document.querySelectorAll('#yearNav a')];
+      const io = new IntersectionObserver(es => es.forEach(e => {
+        if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+      }), { rootMargin: '-40% 0px -55% 0px' });
+      document.querySelectorAll('section.year').forEach(s => io.observe(s));
+      if (links[0]) links[0].classList.add('active');
+    }
+
+    render();
+  </script>
+</body>
+
+</html>
