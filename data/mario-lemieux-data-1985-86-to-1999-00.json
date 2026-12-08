@@ -6203,7 +6203,8 @@
               "image_back": "img/cards/ML66/1995-96-Donruss-Elite---Mario-Lemieux-Series-5-Mario-LemieuxBk.jpg",
               "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/5124/cid/1597593/1995-96-Donruss-Elite-5-Mario-Lemieux",
               "team": "Pittsburgh Penguins",
-              "inCollection": false,
+              "inCollection": true,
+              "price": 29.86,
               "serial_total": 1066
             },
             {
