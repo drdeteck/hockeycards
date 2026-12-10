@@ -1268,7 +1268,8 @@
               "image_back": "img/cards/ML66/2012-13-Upper-Deck---Silver-Skates-SS37-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 7
             }
           ]
         }
