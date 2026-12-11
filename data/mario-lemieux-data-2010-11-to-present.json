@@ -2982,6 +2982,26 @@
               "price": 8
             }
           ]
+        },
+        {
+          "set_key": "2015-16-upper-deck-artifacts-emerald",
+          "set_name": "Emerald",
+          "set_display_name": "2015-16 Upper Deck Artifacts - Emerald",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2015-16-upper-deck-artifacts-emerald-137",
+              "base_number": "137",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 99,
+              "inCollection": false
+            }
+          ]
         }
       ]
     },
@@ -5393,6 +5413,26 @@
               "inCollection": false
             }
           ]
+        },
+        {
+          "set_key": "2018-19-upper-deck-artifacts-emerald",
+          "set_name": "Emerald",
+          "set_display_name": "2018-19 Upper Deck Artifacts - Emerald",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2018-19-upper-deck-artifacts-emerald-134",
+              "base_number": "134",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 99,
+              "inCollection": false
+            }
+          ]
         }
       ]
     },
@@ -7701,7 +7741,9 @@
               "team": "Pittsburgh Penguins",
               "serial_total": 25,
               "inCollection": true,
-              "price": 14.95
+              "price": 14.95,
+              "isTooThickForBinder": true,
+              "excludeFromBinder": true
             }
           ]
         }
