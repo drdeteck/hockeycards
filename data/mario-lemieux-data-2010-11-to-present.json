@@ -4082,7 +4082,8 @@
               "image_back": "img/cards/ML66/2016-17-Upper-Deck---Mastery-Achievements-M2-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": false,
+              "excludeFromBinder": true
             }
           ]
         },
@@ -7660,6 +7661,52 @@
         }
       ]
     },
+    "2023-24-upper-deck-premier": {
+      "set_key": "2023-24-upper-deck-premier",
+      "set_name": "Upper Deck Premier",
+      "set_year_label": "2023-24",
+      "set_year_start": 2023,
+      "set_year_end": 2024,
+      "set_display_name": "2023-24 Upper Deck Premier",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2023-24-upper-deck-premier-95",
+          "base_number": "95",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "",
+          "image_back": "",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "serial_total": 99,
+          "inCollection": false
+        }
+      ],
+      "subsets": [
+        {
+          "set_key": "2023-24-upper-deck-premier-gold",
+          "set_name": "Gold",
+          "set_display_name": "2023-24 Upper Deck Premier - Gold",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2023-24-upper-deck-premier-gold-95",
+              "base_number": "95",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2023-24-Upper-Deck-Premier---Gold-95-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2023-24-Upper-Deck-Premier---Gold-95-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 25,
+              "inCollection": true,
+              "price": 14.95
+            }
+          ]
+        }
+      ]
+    },
     "2023-24-upper-deck-synergy": {
       "set_key": "2023-24-upper-deck-synergy",
       "set_name": "Upper Deck Synergy",
@@ -9404,6 +9451,27 @@
               "team": "Pittsburgh Penguins",
               "serial_total": 250,
               "inCollection": false
+            }
+          ]
+        },
+        {
+          "set_key": "2010-11-panini-certified-top-choice",
+          "set_name": "Top Choice",
+          "set_display_name": "2010-11 Panini Certified - Top Choice",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2010-11-panini-certified-top-choice-12",
+              "base_number": "12",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 500,
+              "inCollection": false,
+              "price": 8.41
             }
           ]
         }

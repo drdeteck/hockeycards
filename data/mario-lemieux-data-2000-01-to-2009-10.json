@@ -11351,6 +11351,28 @@
         }
       ]
     },
+    "2006-07-flair-showcase": {
+      "set_key": "2006-07-flair-showcase",
+      "set_name": "Flair Showcase",
+      "set_year_label": "2006-07",
+      "set_year_start": 2006,
+      "set_year_end": 2007,
+      "set_display_name": "2006-07 Flair Showcase",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2006-07-flair-showcase-256",
+          "base_number": "256",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "",
+          "image_back": "",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        }
+      ]
+    },
     "2006-07-fleer-hockey-headliners": {
       "set_key": "2006-07-fleer-hockey-headliners",
       "set_name": "Fleer Hockey Headliners",
