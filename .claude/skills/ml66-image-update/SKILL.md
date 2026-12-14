@@ -25,7 +25,7 @@ Use this skill for repeat updates where new Mario Lemieux card images are added 
 - If the source year is a single calendar year instead of a season span (e.g. "2013 Panini Boxing Day"), always convert it to the season span before writing any field. The single year is always the **first** year of the span (e.g. `2013` → `2013-14`, never `2012-13`). Apply this to `set_year_label`, `set_key`, `set_display_name`, card `id`, and image filenames — never mix single years and spans for the same product line.
 
 3. Locate target Mario dataset file.
-- Search all four regular files:
+- Search the three regular files:
   - `data/mario-lemieux-data-1985-86-to-1999-00.json`
   - `data/mario-lemieux-data-2000-01-to-2009-10.json`
   - `data/mario-lemieux-data-2010-11-to-present.json`
@@ -36,7 +36,7 @@ Use this skill for repeat updates where new Mario Lemieux card images are added 
 - If card already exists: update `image_front`, `image_back`, and `inCollection` if requested.
 - If card does not exist: add the card object in the correct set/subset with existing schema style.
 - Preserve key ordering used nearby:
-  - `id`, `base_number`, `orientation_front`, `orientation_back`, `image_front`, `image_back`, `tcdb_href`, `team`, `position`, `inCollection`, optional `price`
+  - `id`, `base_number`, `orientation_front`, `orientation_back`, `image_front`, `image_back`, `tcdb_href`, `team`, optional `serial_total`, `inCollection`, optional `price`
 
 5. Follow repository conventions.
 - Keep valid JSON only (no trailing commas, no comments).

@@ -18,9 +18,8 @@ All dependencies are loaded from CDN. There is no `package.json` or `node_module
 
 ## Import workflow
 
-- Do not run `scripts/validate-ml66-ids.ps1` during card imports or data edits. That script is a manual validation tool for the user, not part of the import workflow.
+- Do not run `scripts/validate-ml66-ids.ps1` during card imports or data edits unless the user asks; it is the user's manual validation tool, not part of the import workflow.
 - Import work should be done by directly editing the relevant JSON data file, then performing a simple JSON parse check only if needed.
-- Keep validation scripts out of agent-driven import tasks unless the user explicitly asks to run them.
 
 ---
 
@@ -37,6 +36,7 @@ Each dataset is a JSON file loaded at runtime from `app.js`:
 | `data/mario-lemieux-data-2000-01-to-2009-10.json` | metadata + `sets` object | Mario Lemieux cards from 2000–01 through 2009–10 |
 | `data/mario-lemieux-data-2010-11-to-present.json` | metadata + `sets` object | Mario Lemieux cards from 2010–11 to present |
 | `data/mario-lemieux-data-stickers.json` | metadata + `sets` object | Mario Lemieux sticker cards (all years) |
+| `data/mario-lemieux-data-chase.json` | metadata + `sets` object | Mario Lemieux cards not yet owned or confirmed (Chase list) |
 | `data/96-97-cc-data.json` | set map (`{ [set_key]: Set }`) | 1996–97 Upper Deck Collector's Choice (412 cards) |
 | `data/single-cards.json` | set map (`{ [set_key]: Set }`) | Rookies & singles collections |
 
@@ -77,7 +77,7 @@ Each card has a front image and a back image. Paths are stored directly in the c
 
 - Any image filename that ends with `-placeholder` (before `Fr/Bk` and extension) is a temporary, non-official Chase image.
 - `-placeholder` images are intended to stay in `data/mario-lemieux-data-chase.json` entries.
-- If a card is moved from Chase into a regular existing dataset (`1985-86-to-1999-00` or `2000-01-to-present`), refresh/replace placeholder images with official images and update `image_front`/`image_back` paths accordingly.
+- If a card is moved from Chase into a regular dataset (`1985-86-to-1999-00`, `2000-01-to-2009-10` or `2010-11-to-present`), refresh/replace placeholder images with official images and update `image_front`/`image_back` paths accordingly.
 
 ---
 

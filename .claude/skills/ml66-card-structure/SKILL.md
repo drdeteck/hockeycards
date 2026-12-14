@@ -15,7 +15,7 @@ Use this skill before inserting or moving a Mario Lemieux card in the dataset.
 - Optional price value
 - Optional target dataset file if the user provides it
 
-## Critical rule: parse hierarchy before editing
+## Parse the hierarchy before editing
 - The filename often contains year + product set + subset.
 - Triple dashes `---` in the filename indicate a subset boundary.
 - Example: `2001-02-Pacific---North-America-All-Stars-Die-Cuts-10-Mario-LemieuxFr.jpg`
@@ -45,7 +45,7 @@ Use this skill before inserting or moving a Mario Lemieux card in the dataset.
    - Keep `inCollection` as requested, default to `false` unless told otherwise
    - Add `price` only when explicitly requested or already present on the card lineage
 6. Validate after editing:
-   - JSON parse check only; do not run `scripts/validate-ml66-ids.ps1`
+   - JSON parse check only
    - confirm set/subset placement matches the filename context
    - if ambiguous, ask one concise clarifying question before editing
 

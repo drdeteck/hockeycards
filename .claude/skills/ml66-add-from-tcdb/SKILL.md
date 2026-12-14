@@ -179,7 +179,7 @@ Hardcoded / defaulted values:
 
 ### Step 9 — Validate and write
 - Validate that the modified JSON parses cleanly (no trailing commas, correct nesting).
-- Use a direct JSON parse check only if needed; do not run `scripts/validate-ml66-ids.ps1` as part of the import workflow.
+- Use a direct JSON parse check only if needed.
 - Write the updated file.
 - Do **not** commit (no `git` commands).
 
