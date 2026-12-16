@@ -2161,6 +2161,30 @@
               "team": "Pittsburgh Penguins",
               "inCollection": true,
               "price": 15
+            },
+            {
+              "id": "ml-2001-02-fleer-greats-of-the-game-board-certified-nno-red",
+              "base_number": "NNO",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "img/cards/ML66/2001-02-Fleer-Greats-of-the-Game---Board-Certified-NNO-Mario-LemieuxFr-RedVariant.jpg",
+              "image_back": "img/cards/ML66/2001-02-Fleer-Greats-of-the-Game---Board-Certified-NNO-Mario-LemieuxBk-RedVariant.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": true,
+              "price": 15
+            },
+            {
+              "id": "ml-2001-02-fleer-greats-of-the-game-board-certified-nno-yellow",
+              "base_number": "NNO",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "img/cards/ML66/2001-02-Fleer-Greats-of-the-Game---Board-Certified-NNO-Mario-LemieuxFr-YellowVariant.jpg",
+              "image_back": "img/cards/ML66/2001-02-Fleer-Greats-of-the-Game---Board-Certified-NNO-Mario-LemieuxBk-YellowVariant.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false,
+              "price": 15
             }
           ]
         }
@@ -5212,6 +5236,27 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "serial_total": 100,
+              "inCollection": false
+            }
+          ]
+        },
+        {
+          "set_key": "2002-03-o-pee-chee-o-pee-chee-premier-blue-line",
+          "set_name": "O-Pee-Chee Premier Blue Line",
+          "set_display_name": "2002-03 O-Pee-Chee - O-Pee-Chee Premier Blue Line",
+          "set_tcdb_href": "",
+          "set_type": "parallel",
+          "cards": [
+            {
+              "id": "ml-2002-03-o-pee-chee-o-pee-chee-premier-blue-line-2",
+              "base_number": "2",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 500,
               "inCollection": false
             }
           ]
@@ -10712,15 +10757,14 @@
               "card_type": "memorabilia",
               "orientation_front": "landscape",
               "orientation_back": "landscape",
-              "image_front": "",
-              "image_back": "",
+              "image_front": "img/cards/ML66/2005-06-SPx---Winning-Combos-WC-LF-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2005-06-SPx---Winning-Combos-WC-LF-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "variant_note": "w/ John LeClair",
               "serial_total": 350,
               "inCollection": true,
               "price": 33.00,
-              "excludeFromBinder": true,
               "isMemorabilia": true
             }
           ]

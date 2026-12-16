@@ -347,6 +347,13 @@
                             <span><strong>Serial total:</strong> </span><span
                                 data-bind="text: '/' + card.serial_total"></span>
                         </p>
+                        <!-- ko if: $root.GetCardGridPriceCad(card) -->
+                        <p class="card-profile-type-line card-profile-secondary-line card-profile-price-line">
+                            <span><strong data-bind="text: card.inCollection ? 'Paid:' : 'Market:'"></strong> </span><span
+                                class="card-grid-item-meta-price"
+                                data-bind="html: $root.GetCardGridPriceCad(card), css: { 'card-grid-item-meta-price--owned': card.inCollection }"></span>
+                        </p>
+                        <!-- /ko -->
                         <div class="card-profile-divider" aria-hidden="true"></div>
                         <p class="card-profile-type-line card-profile-secondary-line card-profile-year-line">
                             <span><strong>Year:</strong> </span><span
