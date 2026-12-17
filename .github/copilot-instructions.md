@@ -183,13 +183,16 @@ Mario Lemieux set keys have **no prefix** (e.g. `"1985-86-o-pee-chee"`), not `"m
 
   // --- Collection tracking ---
   "inCollection":     true,                  // true = owned; false or absent = not owned
-  "price":            32.09                  // optional: paid price when inCollection:true, otherwise market/reference price (float)
+  "price":            32.09,                 // optional: paid price when inCollection:true, otherwise market/reference price (float)
+  "price_type":       "bulk",                // optional: only when the card was bought as part of a lot
+  "price_bulk":       120.00                 // optional: total paid for the whole lot (float); only with price_type "bulk"
 }
 ```
 
 **Key fields for collection features:**
 - `inCollection` — boolean; drives the "in collection" badge/filter
 - `price` — float; paid price when `inCollection` is `true`, otherwise market or reference price; displayed on card detail view and used for collection value calculations
+- `price_type` / `price_bulk` — optional, set together on cards bought as part of a lot: `"price_type": "bulk"` and `price_bulk` = the lot total (float, CAD). `price` then holds the per-card price as the user gave it, not recomputed from the lot total, since a lot can be entered over several imports. A normal single purchase has neither field. The app does not read these fields yet.
 - `base_number` — canonical card identifier used in URLs and data lookups
 - `image_front` / `image_back` — relative paths from repo root; empty string if image not yet added
 - `card_variation` — rare. Use only when the same card number exists in several physical variations that are tracked separately (today: back holograms on 1990-91, 1991-92 and 1992-93 Upper Deck base, English and French). Each variation is its own card entry with the same `base_number`, and the slug is appended to the `id` (`ml-1990-91-upper-deck-59-hologram-1990-hockey`) and to the card route (`#1990-91-upper-deck/59-hologram-1990-hockey`). A route with only the number opens the first variation. Variations may share the same images. Hologram slugs in use: `hologram-1990-hockey`, `hologram-1990-comic`, `hologram-1990-baseball`, `hologram-1991-text`, `hologram-1992-diamond`, `hologram-1993-text`.
