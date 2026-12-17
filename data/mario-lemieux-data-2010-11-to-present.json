@@ -2867,7 +2867,8 @@
               "image_back": "img/cards/ML66/2015-16-Upper-Deck---Code-to-Greatness-CTG-24-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 9.5
             }
           ]
         },

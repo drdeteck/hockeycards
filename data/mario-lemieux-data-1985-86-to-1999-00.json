@@ -5131,8 +5131,8 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "default_face": "back",
-              "inCollection": false,
-              "price": 40
+              "inCollection": true,
+              "price": 12
             }
           ]
         }
@@ -8946,7 +8946,8 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "variant_note": "w/ Patrick Roy & Kirk Muller",
-              "inCollection": false
+              "inCollection": true,
+              "price": 43.33
             }
           ]
         }
@@ -11520,6 +11521,38 @@
               "tcdb_href": "https://www.tcdb.com/Checklist.cfm/sid/48890/1998-99-Upper-Deck-Ice-McDonald's---Wayne-Gretzky-Teammates",
               "team": "Pittsburgh Penguins",
               "inCollection": true
+            }
+          ]
+        }
+      ]
+    },
+    "1999-00-be-a-player-millennium-signature-series": {
+      "set_key": "1999-00-be-a-player-millennium-signature-series",
+      "set_name": "Be a Player Millennium Signature Series",
+      "set_year_label": "1999-00",
+      "set_year_start": 1999,
+      "set_year_end": 2000,
+      "set_display_name": "1999-00 Be a Player Millennium Signature Series",
+      "set_tcdb_href": "",
+      "subsets": [
+        {
+          "set_key": "1999-00-be-a-player-millennium-signature-series-pearson",
+          "set_name": "Pearson",
+          "set_display_name": "1999-00 Be a Player Millennium Signature Series - Pearson",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-1999-00-be-a-player-millennium-signature-series-pearson-p-3",
+              "base_number": "P-3",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 300,
+              "inCollection": false,
+              "price": 20.0
             }
           ]
         }

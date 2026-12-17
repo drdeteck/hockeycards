@@ -3006,7 +3006,8 @@
               "image_back": "img/cards/ML66/2001-02-Pacific-Crown-Royale---Jewels-of-the-Crown-25-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 9.58
             }
           ]
         }
@@ -3090,6 +3091,26 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "serial_total": 105,
+              "inCollection": false
+            }
+          ]
+        },
+        {
+          "set_key": "2001-02-pacific-heads-up-red",
+          "set_name": "Red",
+          "set_display_name": "2001-02 Pacific Heads Up - Red",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2001-02-pacific-heads-up-red-78",
+              "base_number": "78",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 165,
               "inCollection": false
             }
           ]
@@ -7350,7 +7371,8 @@
               "image_back": "img/cards/ML66/2002-03-Upper-Deck-Honor-Roll---Students-of-the-Game-SG25-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 2.87
             }
           ]
         }
@@ -7641,7 +7663,8 @@
               "image_back": "img/cards/ML66/2002-03-Upper-Deck-Victory---Bronze-172-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 3.59
             }
           ]
         },
@@ -9495,7 +9518,8 @@
               "image_back": "img/cards/ML66/2003-04-Upper-Deck---Gifted-Greats-GG4-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 8.57
             }
           ]
         },
@@ -11960,7 +11984,8 @@
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
           "serial_total": 999,
-          "inCollection": false
+          "inCollection": true,
+          "price": 6.12
         }
       ]
     },
