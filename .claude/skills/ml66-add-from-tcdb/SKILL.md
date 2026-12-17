@@ -33,7 +33,7 @@ Use this skill to fetch card metadata from a `tcdb.com/ViewCard.cfm/...` URL and
   - **Player name**: confirm it is "Mario Lemieux" (warn if not)
   - **Team**: from the team link (e.g. "Pittsburgh Penguins")
   - **Full set name**: from the page title or breadcrumb (e.g. "2002-03 Topps - Coast to Coast")
-  - **Price**: from "Med. Price: $X.XX" (extract numeric value only, e.g. `1.50`)
+  - **Price**: do **not** extract. TCDB "Med. Price" values (on the page or in a screenshot) are old and do not reflect today's market. Set `price` only when the user gives one explicitly.
   - **Serial total**: when the card/set text contains an `SN<number>` serial marker (for example `SN299`), extract the numeric suffix as `serial_total: 299`; omit `serial_total` when no such marker is present
   - **Parent set SID**: from the "Overview" link in the Set Links section (`/ViewSet.cfm/sid/{parentSID}/...`)
   - **Subset SID**: the `{sid}` from the URL itself
@@ -153,7 +153,7 @@ Examples:
 7. If neither TCDB-named file exists, leave `image_front` and `image_back` as `""`.
 
 ### Step 8 — Build and insert the card object
-Use this field order (omit `price` if not available):
+Use this field order (omit `price` unless the user gave one):
 ```json
 {
   "id": "ml-2002-03-topps-coast-to-coast-cc1",
@@ -175,7 +175,7 @@ Hardcoded / defaulted values:
 - `image_front` / `image_back`: populated with renamed Chase path if image was found in step 7; otherwise `""` 
 - `inCollection`: `false` unless user specified `true`
 - `serial_total`: integer extracted from an `SN<number>` marker (for example `SN299` → `299`); omit when no serial marker is present. Do not include the `SN` prefix or use `variant_note` for this value
-- `price`: float parsed from TCDB price; omit if not present on page
+- `price`: only a price the user gives explicitly; never the TCDB "Med. Price" (stale market data). Omit otherwise
 
 ### Step 9 — Validate and write
 - Validate that the modified JSON parses cleanly (no trailing commas, correct nesting).
@@ -202,7 +202,7 @@ Key ordering for card objects in all Mario Lemieux dataset files:
 - Which file was updated
 - What parent set / subset was created or already existed
 - Card `id` inserted and its `inCollection` value
-- Price recorded (or note that none was found)
+- Price recorded only if the user gave one (TCDB prices are never imported)
 - Whether images were found in `img/cards/ML66/Chase/` and renamed (old TCDB name → new standard name), or note that no images were found
 
 ---

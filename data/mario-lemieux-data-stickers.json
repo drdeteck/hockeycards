@@ -635,7 +635,44 @@
                 }
             ]
         },
-        "1990-91-orange-speckled-border": {
+        "1989-90-all-sports-superstars-unlicensed": {
+            "set_key": "1989-90-all-sports-superstars-unlicensed",
+            "set_name": "All-Sports Superstars Series I / II / III / IV (unlicensed)",
+            "set_year_label": "1989-90",
+            "set_year_start": 1989,
+            "set_year_end": 1990,
+            "set_display_name": "1989-90 All-Sports Superstars Series I / II / III / IV (unlicensed)",
+            "set_tcdb_href": "",
+            "cards": [
+                {
+                    "id": "ml-sticker-1989-90-all-sports-superstars-unlicensed-nno-ser2",
+                    "base_number": "NNO SER2",
+                    "orientation_front": "portrait",
+                    "orientation_back": "landscape",
+                    "image_front": "img/cards/ML66/Stickers/1989-90-All-Sports-Superstars-Series-I-II-III-IV-unlicensed--NNO-(SER2)-Mario-LemieuxFr.jpg",
+                    "image_back": "img/cards/ML66/Stickers/1989-90-All-Sports-Superstars-Series-I-II-III-IV-unlicensed--NNO-(SER2)-Mario-LemieuxBk.jpg",
+                    "tcdb_href": "",
+                    "team": "Pittsburgh Penguins",
+                    "variant_note": "Series II",
+                    "card_type": "card",
+                    "inCollection": false
+                },
+                {
+                    "id": "ml-sticker-1989-90-all-sports-superstars-unlicensed-nno-ser4",
+                    "base_number": "NNO SER4",
+                    "orientation_front": "portrait",
+                    "orientation_back": "landscape",
+                    "image_front": "img/cards/ML66/Stickers/1989-90-All-Sports-Superstars-Series-I-II-III-IV-unlicensed--NNO-(SER4)-Mario-LemieuxFr.jpg",
+                    "image_back": "img/cards/ML66/Stickers/1989-90-All-Sports-Superstars-Series-I-II-III-IV-unlicensed--NNO-(SER4)-Mario-LemieuxBk.jpg",
+                    "tcdb_href": "",
+                    "team": "Pittsburgh Penguins",
+                    "variant_note": "Series IV",
+                    "card_type": "card",
+                    "inCollection": false
+                }
+            ]
+        },
+    "1990-91-orange-speckled-border": {
             "set_key": "1990-91-orange-speckled-border",
             "set_name": "Orange Speckled Border (unlicensed)",
             "set_year_label": "1990-91",
@@ -718,7 +755,53 @@
                 }
             ]
         },
-        "1991-92-legends-sports-memorabilia": {
+        "1990-91-living-legends-blue-unlicensed": {
+            "set_key": "1990-91-living-legends-blue-unlicensed",
+            "set_name": "Living Legends Blue (unlicensed)",
+            "set_year_label": "1990-91",
+            "set_year_start": 1990,
+            "set_year_end": 1991,
+            "set_display_name": "1990-91 Living Legends Blue (unlicensed)",
+            "set_tcdb_href": "",
+            "cards": [
+                {
+                    "id": "ml-sticker-1990-91-living-legends-blue-unlicensed-12",
+                    "base_number": "12",
+                    "orientation_front": "portrait",
+                    "orientation_back": "portrait",
+                    "image_front": "img/cards/ML66/Stickers/1990-Living-Legends-Blue-unlicensed--12-Mario-LemieuxFr.jpg",
+                    "image_back": "img/cards/ML66/Stickers/1990-Living-Legends-Blue-unlicensed--12-Mario-LemieuxBk.jpg",
+                    "tcdb_href": "",
+                    "team": "Pittsburgh Penguins",
+                    "card_type": "card",
+                    "inCollection": false
+                }
+            ]
+        },
+    "1990-91-sport-stars-elite-i-unlicensed": {
+            "set_key": "1990-91-sport-stars-elite-i-unlicensed",
+            "set_name": "Sport Stars Elite I (unlicensed)",
+            "set_year_label": "1990-91",
+            "set_year_start": 1990,
+            "set_year_end": 1991,
+            "set_display_name": "1990-91 Sport Stars Elite I (unlicensed)",
+            "set_tcdb_href": "",
+            "cards": [
+                {
+                    "id": "ml-sticker-1990-91-sport-stars-elite-i-unlicensed-nno",
+                    "base_number": "NNO",
+                    "orientation_front": "portrait",
+                    "orientation_back": "portrait",
+                    "image_front": "img/cards/ML66/Stickers/1990-Sport-Stars-Elite-I-unlicensed--NNO-Mario-LemieuxFr.jpg",
+                    "image_back": "img/cards/ML66/Stickers/1990-Sport-Stars-Elite-I-unlicensed--NNO-Mario-LemieuxBk.jpg",
+                    "tcdb_href": "",
+                    "team": "Pittsburgh Penguins",
+                    "card_type": "card",
+                    "inCollection": false
+                }
+            ]
+        },
+    "1991-92-legends-sports-memorabilia": {
             "set_key": "1991-92-legends-sports-memorabilia",
             "set_name": "Legends Sports Memorabilia",
             "set_year_label": "1991-92",
@@ -945,6 +1028,43 @@
                     "team": "Pittsburgh Penguins",
                     "card_type": "sticker",
                     "inCollection": true
+                }
+            ]
+        },
+        "1992-93-ballstreet": {
+            "set_key": "1992-93-ballstreet",
+            "set_name": "Ballstreet",
+            "set_year_label": "1992-93",
+            "set_year_start": 1992,
+            "set_year_end": 1993,
+            "set_display_name": "1992-93 Ballstreet",
+            "set_tcdb_href": "",
+            "cards": [
+                {
+                    "id": "ml-sticker-1992-93-ballstreet-4",
+                    "base_number": "4",
+                    "orientation_front": "portrait",
+                    "orientation_back": "portrait",
+                    "image_front": "img/cards/ML66/Stickers/1992-Ballstreet-4-Mario-LemieuxFr.jpg",
+                    "image_back": "img/cards/ML66/Stickers/1992-Ballstreet-4-Mario-LemieuxBk.jpg",
+                    "tcdb_href": "",
+                    "team": "Pittsburgh Penguins",
+                    "variant_note": "Volume 2 Issue 1",
+                    "card_type": "card",
+                    "inCollection": false
+                },
+                {
+                    "id": "ml-sticker-1992-93-ballstreet-nno",
+                    "base_number": "NNO",
+                    "orientation_front": "portrait",
+                    "orientation_back": "portrait",
+                    "image_front": "img/cards/ML66/Stickers/1992-Ballstreet-NNO-Mario-LemieuxFr.jpg",
+                    "image_back": "img/cards/ML66/Stickers/1992-Ballstreet-NNO-Mario-LemieuxBk.jpg",
+                    "tcdb_href": "",
+                    "team": "Pittsburgh Penguins",
+                    "variant_note": "Volume 2 Issue 7",
+                    "card_type": "card",
+                    "inCollection": false
                 }
             ]
         },

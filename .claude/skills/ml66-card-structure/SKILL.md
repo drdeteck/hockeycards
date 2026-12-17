@@ -43,7 +43,8 @@ Use this skill before inserting or moving a Mario Lemieux card in the dataset.
    - Use relative image paths from repo root
    - Keep valid JSON and 2-space indentation
    - Keep `inCollection` as requested, default to `false` unless told otherwise
-   - Add `price` only when explicitly requested or already present on the card lineage
+   - Add `price` only when the user gives one explicitly in the request or it is already present on the card lineage
+   - Never take `price` from a TCDB screenshot or page ("Med. Price: $X.XX"): those prices are old and do not reflect today's market. Omit `price` instead
 6. Validate after editing:
    - JSON parse check only
    - confirm set/subset placement matches the filename context
