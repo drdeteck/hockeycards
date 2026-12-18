@@ -54,7 +54,10 @@
               "image_back": "img/cards/ML66/2010-11-Panini-Zenith---Red-Hot-125-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         }
@@ -524,7 +527,10 @@
           "image_back": "img/cards/ML66/2011-12-SP-Game-Used-74-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true,
+          "price": 6.28,
+          "price_type": "bulk",
+          "price_bulk": 270
         }
       ]
     },
@@ -581,7 +587,10 @@
           "image_back": "img/cards/ML66/2011-12-Upper-Deck-Black-Diamond-222-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true,
+          "price": 6.28,
+          "price_type": "bulk",
+          "price_bulk": 270
         }
       ]
     },
@@ -802,7 +811,10 @@
               "image_back": "img/cards/ML66/2012-13-O-Pee-Chee---Retro-597-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         },
@@ -997,8 +1009,11 @@
               "image_back": "img/cards/ML66/2012-13-Panini-Rookie-Anthology---Contenders-Legacies-L6-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false,
-              "serial_total": 999
+              "serial_total": 999,
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         }
@@ -1373,7 +1388,10 @@
               "image_back": "img/cards/ML66/2013-14-Fleer-Showcase---SkyBox-Premium-3-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         },
@@ -2590,7 +2608,10 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "serial_total": 299,
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         },
@@ -2995,12 +3016,15 @@
               "base_number": "137",
               "orientation_front": "portrait",
               "orientation_back": "portrait",
-              "image_front": "",
-              "image_back": "",
+              "image_front": "img/cards/ML66/2015-16-Upper-Deck-Artifacts---Emerald-137-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2015-16-Upper-Deck-Artifacts---Emerald-137-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "serial_total": 99,
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         }
@@ -3024,7 +3048,10 @@
           "image_back": "img/cards/ML66/2015-16-SPx-95-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true,
+          "price": 6.28,
+          "price_type": "bulk",
+          "price_bulk": 270
         }
       ]
     },
@@ -3177,7 +3204,10 @@
           "image_back": "img/cards/ML66/2015-16-Upper-Deck-Overtime-44-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true,
+          "price": 6.28,
+          "price_type": "bulk",
+          "price_bulk": 270
         }
       ],
       "subsets": [
@@ -3603,6 +3633,29 @@
           ]
         },
         {
+          "set_key": "2012-13-fleer-retro-flair-showcase-row2-legacy-collection",
+          "set_name": "Flair Showcase Row 2 Legacy Collection",
+          "set_display_name": "2012-13 Fleer Retro - Flair Showcase Row 2 Legacy Collection",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2012-13-fleer-retro-flair-showcase-row2-legacy-collection-11",
+              "base_number": "11",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2012-13-Fleer-Retro---Flair-Showcase-Row-2-Legacy-Collection-11-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2012-13-Fleer-Retro---Flair-Showcase-Row-2-Legacy-Collection-11-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 150,
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
+            }
+          ]
+        },
+        {
           "set_key": "2012-13-fleer-retro-metal-universe",
           "set_name": "Metal Universe",
           "set_display_name": "2012-13 Fleer Retro - Metal Universe",
@@ -3797,7 +3850,10 @@
               "image_back": "img/cards/ML66/2016-17-O-Pee-Chee---VSeriesC-S-40-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         },
@@ -4226,7 +4282,10 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "serial_total": 251,
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         }
@@ -4667,8 +4726,11 @@
               "image_back": "img/cards/ML66/2017-18-Upper-Deck---Mastery-Achievements-M-E-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false,
-              "excludeFromBinder": true
+              "excludeFromBinder": true,
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         },
@@ -4775,7 +4837,10 @@
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
           "variant_note": "Legend",
-          "inCollection": false
+          "inCollection": true,
+          "price": 6.28,
+          "price_type": "bulk",
+          "price_bulk": 270
         }
       ]
     },
@@ -4939,7 +5004,10 @@
               "image_back": "img/cards/ML66/2017-Upper-Deck-Team-Canada-Juniors---Program-of-Excellence-1997-98-Retro-POE97-8-Mario-LemieuxBk.jpg",
               "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/158798/cid/10221390/2017-Upper-Deck-Team-Canada-Juniors-Program-of-Excellence-POE-27-Mario-Lemieux",
               "team": "Team Canada",
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         },
@@ -5426,12 +5494,15 @@
               "base_number": "134",
               "orientation_front": "portrait",
               "orientation_back": "portrait",
-              "image_front": "",
-              "image_back": "",
+              "image_front": "img/cards/ML66/2018-19-Upper-Deck-Artifacts---Emerald-134-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2018-19-Upper-Deck-Artifacts---Emerald-134-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "serial_total": 99,
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         }
@@ -6242,6 +6313,25 @@
           ]
         },
         {
+          "set_key": "2020-21-upper-deck-synergy-red-bounty",
+          "set_name": "Red Bounty",
+          "set_display_name": "2020-21 Upper Deck Synergy - Red Bounty",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2020-21-upper-deck-synergy-red-bounty-70",
+              "base_number": "70",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2020-21-Upper-Deck-Synergy---Red-Bounty-70-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2020-21-Upper-Deck-Synergy---Red-Bounty-70-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        },
+        {
           "set_key": "2020-21-upper-deck-synergy-stanley-cup-journey-regular-season",
           "set_name": "Stanley Cup Journey - Regular Season",
           "set_display_name": "2020-21 Upper Deck Synergy - Stanley Cup Journey - Regular Season",
@@ -6425,6 +6515,29 @@
               "image_back": "img/cards/ML66/2021-22-SP-Game-Used---Purity-P-46-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
+            }
+          ]
+        },
+        {
+          "set_key": "2021-22-sp-game-used-purity-gold",
+          "set_name": "Purity Gold",
+          "set_display_name": "2021-22 SP Game Used - Purity Gold",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2021-22-sp-game-used-purity-gold-p46",
+              "base_number": "P-46",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 150,
               "inCollection": false
             }
           ]
@@ -9138,8 +9251,11 @@
           "image_back": "img/cards/ML66/2010-11-Upper-Deck-Artifacts-196-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false,
-          "serial_total": 999
+          "serial_total": 999,
+          "inCollection": true,
+          "price": 6.28,
+          "price_type": "bulk",
+          "price_bulk": 270
         }
       ]
     },
@@ -9432,7 +9548,10 @@
           "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/10588/cid/1551771/2010-11-Panini-Certified-156-Mario-Lemieux-",
           "team": "Pittsburgh Penguins",
           "serial_total": 500,
-          "inCollection": false
+          "inCollection": true,
+          "price": 6.28,
+          "price_type": "bulk",
+          "price_bulk": 270
         }
       ],
       "subsets": [
@@ -9498,6 +9617,29 @@
           ]
         },
         {
+          "set_key": "2010-11-panini-certified-legends-mirror-red",
+          "set_name": "Legends Mirror Red",
+          "set_display_name": "2010-11 Panini Certified - Legends Mirror Red",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2010-11-panini-certified-legends-mirror-red-4",
+              "base_number": "4",
+              "orientation_front": "landscape",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2010-11-Panini-Certified---Legends-Mirror-Red-4-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2010-11-Panini-Certified---Legends-Mirror-Red-4-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 250,
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
+            }
+          ]
+        },
+        {
           "set_key": "2010-11-panini-certified-top-choice",
           "set_name": "Top Choice",
           "set_display_name": "2010-11 Panini Certified - Top Choice",
@@ -9515,6 +9657,29 @@
               "serial_total": 500,
               "inCollection": false,
               "price": 8.41
+            }
+          ]
+        },
+        {
+          "set_key": "2010-11-panini-certified-top-choice-mirror-red",
+          "set_name": "Top Choice Mirror Red",
+          "set_display_name": "2010-11 Panini Certified - Top Choice Mirror Red",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2010-11-panini-certified-top-choice-mirror-red-12",
+              "base_number": "12",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "img/cards/ML66/2010-11-Panini-Certified---Top-Choice-Mirror-Red-12-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2010-11-Panini-Certified---Top-Choice-Mirror-Red-12-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 250,
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         }
@@ -9559,7 +9724,10 @@
               "image_back": "img/cards/ML66/2010-11-Panini-Crown-Royale---Legends-4-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         }
@@ -10085,7 +10253,12 @@
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
           "serial_total": 299,
-          "inCollection": false
+          "inCollection": true,
+          "price": 6.28,
+          "price_type": "bulk",
+          "price_bulk": 270,
+          "excludeFromBinder": true,
+          "isTooThickForBinder": true
         }
       ]
     },

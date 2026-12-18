@@ -650,8 +650,8 @@
               "base_number": "77",
               "orientation_front": "portrait",
               "orientation_back": "portrait",
-              "image_front": "",
-              "image_back": "",
+              "image_front": "img/cards/ML66/2000-01-Pacific-Private-Stock-Titanium---Red-77-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2000-01-Pacific-Private-Stock-Titanium---Red-77-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "serial_total": 299,
@@ -2822,7 +2822,10 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "variant_note": "w/ Johan Hedberg & Alexei Kovalev",
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         },
@@ -4175,7 +4178,10 @@
               "image_back": "img/cards/ML66/2001-02-Topps-Chrome---Mario-Returns-MR1-Mario-LemieuxBk.jpg",
               "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/50204/cid/1712804/2001-02-Topps-Chrome-MR1-Mario-Lemieux",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             },
             {
               "id": "ml-2001-02-topps-chrome-mario-returns-mr2",
@@ -6224,7 +6230,10 @@
               "image_back": "img/cards/ML66/2002-03-Pacific-Private-Stock-Reserve---Elite-5-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         }
@@ -6918,7 +6927,8 @@
               "image_back": "img/cards/ML66/2002-03-Topps-Chrome---Refractors-2-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": false,
+              "price": 128
             }
           ]
         }
@@ -8058,7 +8068,10 @@
               "image_back": "img/cards/ML66/2003-04-O-Pee-Chee---Topps-Canadian-Idols-CI-4-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         },
@@ -8948,7 +8961,10 @@
               "image_back": "img/cards/ML66/2003-04-Pacific-Supreme---Generations-8-Mario-Lemieux--Marc-Andre-FleuryBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         },
@@ -9459,7 +9475,10 @@
               "image_back": "img/cards/ML66/2003-04-Upper-Deck---Power-Zone-PZ-9-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 6.28,
+              "price_type": "bulk",
+              "price_bulk": 270
             }
           ]
         },
@@ -9653,7 +9672,10 @@
           "image_back": "img/cards/ML66/2003-04-Upper-Deck-Bee-Hive-158b-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true,
+          "price": 6.28,
+          "price_type": "bulk",
+          "price_bulk": 270
         }
       ]
     },
@@ -10897,6 +10919,28 @@
               "price": 1.5
             }
           ]
+        },
+        {
+          "set_key": "2005-06-ultra-super-six-jerseys",
+          "set_name": "Super Six Jerseys",
+          "set_display_name": "2005-06 Ultra - Super Six Jerseys",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2005-06-ultra-super-six-jerseys-ssj-ml",
+              "base_number": "SSJ-ML",
+              "card_type": "memorabilia",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "img/cards/ML66/2005-06-Ultra---Super-Six-Jerseys-SSJ-ML-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2005-06-Ultra---Super-Six-Jerseys-SSJ-ML-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": true,
+              "price": 36,
+              "isMemorabilia": true
+            }
+          ]
         }
       ]
     },
@@ -11433,11 +11477,14 @@
           "base_number": "256",
           "orientation_front": "portrait",
           "orientation_back": "portrait",
-          "image_front": "",
-          "image_back": "",
+          "image_front": "img/cards/ML66/2006-07-Flair-Showcase-256-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2006-07-Flair-Showcase-256-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true,
+          "price": 6.28,
+          "price_type": "bulk",
+          "price_bulk": 270
         }
       ]
     },
@@ -12168,7 +12215,10 @@
           "image_back": "img/cards/ML66/2008-09-Upper-Deck-Black-Diamond-181-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true,
+          "price": 6.28,
+          "price_type": "bulk",
+          "price_bulk": 270
         }
       ],
       "subsets": [
@@ -12514,7 +12564,10 @@
           "image_back": "img/cards/ML66/2006-07-Upper-Deck-Power-Play---Cup-Celebrations-CC6-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true,
+          "price": 6.28,
+          "price_type": "bulk",
+          "price_bulk": 270
         }
       ],
       "subsets": []
@@ -13444,8 +13497,11 @@
           "image_back": "img/cards/ML66/2009-10-SP-Authentic-128-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false,
-          "serial_total": 1999
+          "serial_total": 1999,
+          "inCollection": true,
+          "price": 6.28,
+          "price_type": "bulk",
+          "price_bulk": 270
         }
       ],
       "subsets": [
