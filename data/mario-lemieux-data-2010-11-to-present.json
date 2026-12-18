@@ -412,6 +412,54 @@
         }
       ]
     },
+    "2011-12-panini-dominion": {
+      "set_key": "2011-12-panini-dominion",
+      "set_name": "Panini Dominion",
+      "set_year_label": "2011-12",
+      "set_year_start": 2011,
+      "set_year_end": 2012,
+      "set_display_name": "2011-12 Panini Dominion",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2011-12-panini-dominion-66",
+          "base_number": "66",
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "",
+          "image_back": "",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "serial_total": 199,
+          "inCollection": false
+        }
+      ],
+      "subsets": [
+        {
+          "set_key": "2011-12-panini-dominion-jerseys",
+          "set_name": "Jerseys",
+          "set_display_name": "2011-12 Panini Dominion - Jerseys",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2011-12-panini-dominion-jerseys-75",
+              "base_number": "75",
+              "card_type": "memorabilia",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 50,
+              "inCollection": false,
+              "isMemorabilia": true,
+              "excludeFromBinder": true
+            }
+          ]
+        }
+      ]
+    },
     "2011-12-panini-pinnacle": {
       "set_key": "2011-12-panini-pinnacle",
       "set_name": "Panini Pinnacle",
@@ -556,6 +604,30 @@
           "inCollection": true,
           "price": 10.80
         }
+      ],
+      "subsets": [
+        {
+          "set_key": "2011-12-spx-winning-materials",
+          "set_name": "Winning Materials",
+          "set_display_name": "2011-12 SPx - Winning Materials",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2011-12-spx-winning-materials-wm-ml",
+              "base_number": "WM-ML",
+              "card_type": "memorabilia",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false,
+              "isMemorabilia": true,
+              "excludeFromBinder": true
+            }
+          ]
+        }
       ]
     },
     "2011-12-upper-deck-black-diamond": {
@@ -591,6 +663,30 @@
           "price": 6.28,
           "price_type": "bulk",
           "price_bulk": 270
+        }
+      ],
+      "subsets": [
+        {
+          "set_key": "2011-12-upper-deck-black-diamond-dual-jerseys",
+          "set_name": "Dual Jerseys",
+          "set_display_name": "2011-12 Upper Deck Black Diamond - Dual Jerseys",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2011-12-upper-deck-black-diamond-dual-jerseys-gr8-ml",
+              "base_number": "GR8-ML",
+              "card_type": "memorabilia",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "img/cards/ML66/2011-12-Upper-Deck-Black-Diamond---Dual-Jerseys-GR8-ML-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2011-12-Upper-Deck-Black-Diamond---Dual-Jerseys-GR8-ML-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false,
+              "isMemorabilia": true,
+              "excludeFromBinder": true
+            }
+          ]
         }
       ]
     },
@@ -1176,6 +1272,28 @@
               "inCollection": false
             }
           ]
+        },
+        {
+          "set_key": "2012-13-upper-deck-artifacts-treasured-swatches-jerseys-blue",
+          "set_name": "Treasured Swatches Jerseys Blue",
+          "set_display_name": "2012-13 Upper Deck Artifacts - Treasured Swatches Jerseys Blue",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2012-13-upper-deck-artifacts-treasured-swatches-jerseys-blue-ts-ml",
+              "base_number": "TS-ML",
+              "card_type": "memorabilia",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false,
+              "isMemorabilia": true,
+              "excludeFromBinder": true
+            }
+          ]
         }
       ]
     },
@@ -1446,6 +1564,31 @@
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
           "inCollection": false
+        }
+      ],
+      "subsets": [
+        {
+          "set_key": "2013-14-in-the-game-decades-1990s-game-used-jerseys-black",
+          "set_name": "Game Used Jerseys Black",
+          "set_display_name": "2013-14 In The Game Decades 1990s - Game Used Jerseys Black",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2013-14-in-the-game-decades-1990s-game-used-jerseys-black-m-22",
+              "base_number": "M-22",
+              "card_type": "memorabilia",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "variant_note": "PR84",
+              "inCollection": false,
+              "isMemorabilia": true,
+              "excludeFromBinder": true
+            }
+          ]
         }
       ]
     },
@@ -1901,6 +2044,52 @@
               "inCollection": false
             }
           ]
+        },
+        {
+          "set_key": "2013-14-upper-deck-artifacts-tundra-tandems-blue-dual-jersey",
+          "set_name": "Tundra Tandems Blue Dual Jersey",
+          "set_display_name": "2013-14 Upper Deck Artifacts - Tundra Tandems Blue Dual Jersey",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2013-14-upper-deck-artifacts-tundra-tandems-blue-dual-jersey-tt-lj",
+              "base_number": "TT-LJ",
+              "card_type": "memorabilia",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "img/cards/ML66/2013-14-Upper-Deck-Artifacts---Tundra-Tandems-Blue-Dual-Jersey-TT-LJ-Mario-Lemieux-Jaromir-JagrFr.jpg",
+              "image_back": "img/cards/ML66/2013-14-Upper-Deck-Artifacts---Tundra-Tandems-Blue-Dual-Jersey-TT-LJ-Mario-Lemieux-Jaromir-JagrBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "variant_note": "with Jaromir Jagr",
+              "inCollection": false,
+              "isMemorabilia": true,
+              "excludeFromBinder": true
+            }
+          ]
+        },
+        {
+          "set_key": "2013-14-upper-deck-artifacts-jersey-jersey-silver",
+          "set_name": "Jersey-Jersey Silver",
+          "set_display_name": "2013-14 Upper Deck Artifacts - Jersey-Jersey Silver",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2013-14-upper-deck-artifacts-jersey-jersey-silver-54",
+              "base_number": "54",
+              "card_type": "memorabilia",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 125,
+              "inCollection": false,
+              "isMemorabilia": true,
+              "excludeFromBinder": true
+            }
+          ]
         }
       ]
     },
@@ -2150,6 +2339,31 @@
               "serial_total": 1,
               "inCollection": true,
               "price": 38.67,
+              "excludeFromBinder": true,
+              "isTooThickForBinder": true,
+              "isMemorabilia": true
+            }
+          ]
+        },
+        {
+          "set_key": "2015-16-in-the-game-final-vault-2012-13-in-the-game-heroes-and-prospects-hero-and-prospect-jerseys-red-vault-stamp",
+          "set_name": "2012-13 In The Game Heroes and Prospects - Hero and Prospect Jerseys (Red Vault Stamp)",
+          "set_display_name": "2015-16 In The Game Final Vault - 2012-13 In The Game Heroes and Prospects - Hero and Prospect Jerseys (Red Vault Stamp)",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2015-16-in-the-game-final-vault-2012-13-in-the-game-heroes-and-prospects-hero-and-prospect-jerseys-red-vault-stamp-hp-04",
+              "base_number": "HP-04",
+              "card_type": "memorabilia",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2015-16-In-The-Game-Final-Vault---2012-13-In-The-Game-Heroes-and-Prospects-Hero-and-Prospect-Jerseys-Red-Vault-Stamp-HP-04-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2015-16-In-The-Game-Final-Vault---2012-13-In-The-Game-Heroes-and-Prospects-Hero-and-Prospect-Jerseys-Red-Vault-Stamp-HP-04-Mario-LemieuxBk.jpg",
+              "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/712318/cid/41489956",
+              "team": "Pittsburgh Penguins",
+              "variant_note": "with Nathan MacKinnon",
+              "serial_total": 1,
+              "inCollection": false,
               "excludeFromBinder": true,
               "isTooThickForBinder": true,
               "isMemorabilia": true
@@ -2548,6 +2762,40 @@
           "team": "Pittsburgh Penguins",
           "inCollection": true,
           "price": 8
+        }
+      ]
+    },
+    "2014-15-sp-game-used": {
+      "set_key": "2014-15-sp-game-used",
+      "set_name": "SP Game Used",
+      "set_year_label": "2014-15",
+      "set_year_start": 2014,
+      "set_year_end": 2015,
+      "set_display_name": "2014-15 SP Game Used",
+      "set_tcdb_href": "",
+      "cards": [],
+      "subsets": [
+        {
+          "set_key": "2014-15-sp-game-used-career-legacy-jerseys",
+          "set_name": "Career Legacy Jerseys",
+          "set_display_name": "2014-15 SP Game Used - Career Legacy Jerseys",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2014-15-sp-game-used-career-legacy-jerseys-cl-ml",
+              "base_number": "CL-ML",
+              "card_type": "memorabilia",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false,
+              "isMemorabilia": true,
+              "excludeFromBinder": true
+            }
+          ]
         }
       ]
     },

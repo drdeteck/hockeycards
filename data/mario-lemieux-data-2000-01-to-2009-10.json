@@ -7573,6 +7573,30 @@
           "inCollection": false,
           "serial_total": 399
         }
+      ],
+      "subsets": [
+        {
+          "set_key": "2002-03-upper-deck-premier-collection-jerseys-silver",
+          "set_name": "Jerseys Silver",
+          "set_display_name": "2002-03 Upper Deck Premier Collection - Jerseys Silver",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2002-03-upper-deck-premier-collection-jerseys-silver-pp-ml",
+              "base_number": "PP-ML",
+              "card_type": "memorabilia",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 99,
+              "inCollection": false,
+              "isMemorabilia": true
+            }
+          ]
+        }
       ]
     },
     "2002-03-upper-deck-rookie-update": {
@@ -7608,6 +7632,30 @@
           "inCollection": true,
           "serial_total": 999,
           "price": 9.99
+        }
+      ],
+      "subsets": [
+        {
+          "set_key": "2002-03-upper-deck-rookie-update-dignified-jerseys",
+          "set_name": "Dignified Jerseys",
+          "set_display_name": "2002-03 Upper Deck Rookie Update - Dignified Jerseys",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2002-03-upper-deck-rookie-update-dignified-jerseys-d-ml",
+              "base_number": "D-ML",
+              "card_type": "memorabilia",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "",
+              "image_back": "",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "serial_total": 299,
+              "inCollection": false,
+              "isMemorabilia": true
+            }
+          ]
         }
       ]
     },
@@ -11124,6 +11172,27 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "inCollection": true
+            }
+          ]
+        },
+        {
+          "set_key": "2005-06-upper-deck-ice-frozen-fabrics",
+          "set_name": "Frozen Fabrics",
+          "set_display_name": "2005-06 Upper Deck Ice - Frozen Fabrics",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2005-06-upper-deck-ice-frozen-fabrics-ff-ml",
+              "base_number": "FF-ML",
+              "card_type": "memorabilia",
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "img/cards/ML66/2005-06-Upper-Deck-Ice---Frozen-Fabrics-FF-ML-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2005-06-Upper-Deck-Ice---Frozen-Fabrics-FF-ML-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false,
+              "isMemorabilia": true
             }
           ]
         }
