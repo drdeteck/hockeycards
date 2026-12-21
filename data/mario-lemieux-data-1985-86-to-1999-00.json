@@ -64,6 +64,7 @@
           "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/4861/cid/1174634/1985-86-Topps-9-Mario-Lemieux",
           "team": "Pittsburgh Penguins",
           "excludeFromBinder": true,
+          "isTooThickForBinder": true,
           "variant_note": "Rookie"
         }
       ]
@@ -1914,6 +1915,7 @@
           "team": "Pittsburgh Penguins",
           "card_type": "autograph",
           "excludeFromBinder": true,
+          "isTooThickForBinder": true,
           "serial_total": 2000,
           "inCollection": false,
           "price": 210
@@ -3164,6 +3166,7 @@
               "image_back": "img/cards/ML66/1993-94-Leaf---Authentic-Autograph-NNO-Mario-LemieuxBk.jpg",
               "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/430048/cid/24653587/1993-94-Leaf-NNO-Mario-Lemieux",
               "excludeFromBinder": true,
+              "isTooThickForBinder": true,
               "inCollection": false,
               "price": 666.66
             }
@@ -6013,6 +6016,7 @@
           "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/5121/cid/18311565/1995-96-Donruss-Elite-NNO-Eric-Lindros-/-Mario-Lemieux",
           "team": "Pittsburgh Penguins",
           "excludeFromBinder": true,
+          "isTooThickForBinder": true,
           "inCollection": false
         }
       ],
@@ -6217,6 +6221,7 @@
               "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/5124/cid/1597595/1995-96-Donruss-Elite-7-Mario-Lemieux",
               "team": "Pittsburgh Penguins",
               "excludeFromBinder": true,
+              "isTooThickForBinder": true,
               "inCollection": false,
               "serial_total": 1066,
               "price": 339.76
@@ -8707,6 +8712,7 @@
               "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/411533/cid/1603170/1996-97-Donruss-Canadian-Ice-NNO-Mario-Lemieux",
               "team": "Pittsburgh Penguins",
               "excludeFromBinder": true,
+              "isTooThickForBinder": true,
               "inCollection": false,
               "price": 150
             }
@@ -8905,6 +8911,7 @@
               "serial_total": 250,
               "is_image_placeholder": true,
               "excludeFromBinder": true,
+              "isTooThickForBinder": true,
               "price": 400
             }
           ],
@@ -9853,6 +9860,7 @@
               "orientation_front": "square",
               "orientation_back": "square",
               "excludeFromBinder": true,
+              "isTooThickForBinder": true,
               "image_front": "img/cards/ML66/1996-97-Pinnacle-Mint-Collection---Coins-Brass-1-Mario-LemieuxFr.png",
               "image_back": "img/cards/ML66/1996-97-Pinnacle-Mint-Collection---Coins-Brass-1-Mario-LemieuxBk.png",
               "tcdb_href": "",
@@ -9876,6 +9884,7 @@
               "orientation_front": "square",
               "orientation_back": "square",
               "excludeFromBinder": true,
+              "isTooThickForBinder": true,
               "image_front": "img/cards/ML66/1996-97-Pinnacle-Mint-Collection---Coins-Nickel-1-Mario-LemieuxFr.png",
               "image_back": "img/cards/ML66/1996-97-Pinnacle-Mint-Collection---Coins-Nickel-1-Mario-LemieuxBk.png",
               "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/48592/cid/1606071/1996-97-Pinnacle-Mint-Collection-1-Mario-Lemieux",

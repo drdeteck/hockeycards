@@ -1198,7 +1198,8 @@
                     "tcdb_href": "",
                     "team": "Pittsburgh Penguins",
                     "card_type": "sticker",
-                    "inCollection": false
+                    "inCollection": true,
+                    "price": 1
                 }
             ]
         },
@@ -2072,7 +2073,8 @@
                             "inCollection": true,
                             "price": 6.28,
                             "price_type": "bulk",
-                            "price_bulk": 270
+                            "price_bulk": 270,
+                            "excludeFromBinder": true
                         }
                     ]
                 }

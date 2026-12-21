@@ -7587,12 +7587,15 @@
               "card_type": "memorabilia",
               "orientation_front": "portrait",
               "orientation_back": "portrait",
-              "image_front": "",
-              "image_back": "",
+              "image_front": "img/cards/ML66/2002-03-Upper-Deck-Premier-Collection---Jerseys-Silver-PP-ML-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2002-03-Upper-Deck-Premier-Collection---Jerseys-Silver-PP-ML-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "serial_total": 99,
-              "inCollection": false,
+              "inCollection": true,
+              "price": 22.5,
+              "price_type": "bulk",
+              "price_bulk": 270,
               "isMemorabilia": true
             }
           ]
@@ -7647,12 +7650,15 @@
               "card_type": "memorabilia",
               "orientation_front": "landscape",
               "orientation_back": "landscape",
-              "image_front": "",
-              "image_back": "",
+              "image_front": "img/cards/ML66/2002-03-Upper-Deck-Rookie-Update---Dignified-Jerseys-D-ML-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2002-03-Upper-Deck-Rookie-Update---Dignified-Jerseys-D-ML-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "serial_total": 299,
-              "inCollection": false,
+              "inCollection": true,
+              "price": 22.5,
+              "price_type": "bulk",
+              "price_bulk": 270,
               "isMemorabilia": true
             }
           ]
@@ -7741,7 +7747,8 @@
               "image_back": "img/cards/ML66/2002-03-Upper-Deck-Victory---National-Pride-NP11-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 2.75
             }
           ]
         },
@@ -11191,7 +11198,10 @@
               "image_back": "img/cards/ML66/2005-06-Upper-Deck-Ice---Frozen-Fabrics-FF-ML-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false,
+              "inCollection": true,
+              "price": 22.5,
+              "price_type": "bulk",
+              "price_bulk": 270,
               "isMemorabilia": true
             }
           ]
@@ -12932,7 +12942,8 @@
           "team": "Pittsburgh Penguins",
           "inCollection": false,
           "serial_total": 599,
-          "excludeFromBinder": true
+          "excludeFromBinder": true,
+          "isTooThickForBinder": true
         },
         {
           "id": "ml-2009-10-upper-deck-trilogy-66",

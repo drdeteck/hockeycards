@@ -447,12 +447,15 @@
               "card_type": "memorabilia",
               "orientation_front": "portrait",
               "orientation_back": "portrait",
-              "image_front": "",
-              "image_back": "",
+              "image_front": "img/cards/ML66/2011-12-Panini-Dominion---Jerseys-75-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2011-12-Panini-Dominion---Jerseys-75-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "serial_total": 50,
-              "inCollection": false,
+              "inCollection": true,
+              "price": 22.5,
+              "price_type": "bulk",
+              "price_bulk": 270,
               "isMemorabilia": true,
               "excludeFromBinder": true
             }
@@ -617,12 +620,15 @@
               "base_number": "WM-ML",
               "card_type": "memorabilia",
               "orientation_front": "landscape",
-              "orientation_back": "landscape",
-              "image_front": "",
-              "image_back": "",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2011-12-SPx---Winning-Materials-WM-ML-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2011-12-SPx---Winning-Materials-WM-ML-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false,
+              "inCollection": true,
+              "price": 22.5,
+              "price_type": "bulk",
+              "price_bulk": 270,
               "isMemorabilia": true,
               "excludeFromBinder": true
             }
@@ -682,7 +688,10 @@
               "image_back": "img/cards/ML66/2011-12-Upper-Deck-Black-Diamond---Dual-Jerseys-GR8-ML-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false,
+              "inCollection": true,
+              "price": 22.5,
+              "price_type": "bulk",
+              "price_bulk": 270,
               "isMemorabilia": true,
               "excludeFromBinder": true
             }
@@ -1076,7 +1085,9 @@
           "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/82044/cid/5984397/2012-13-Panini-Prime-50-Mario-Lemieux",
           "team": "Pittsburgh Penguins",
           "inCollection": true,
-          "price": 20
+          "price": 20,
+          "excludeFromBinder": true,
+          "isTooThickForBinder": true
         }
       ]
     },
@@ -1285,11 +1296,14 @@
               "card_type": "memorabilia",
               "orientation_front": "landscape",
               "orientation_back": "landscape",
-              "image_front": "",
-              "image_back": "",
+              "image_front": "img/cards/ML66/2012-13-Upper-Deck-Artifacts---Treasured-Swatches-Jerseys-Blue-TS-ML-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2012-13-Upper-Deck-Artifacts---Treasured-Swatches-Jerseys-Blue-TS-ML-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false,
+              "inCollection": true,
+              "price": 22.5,
+              "price_type": "bulk",
+              "price_bulk": 270,
               "isMemorabilia": true,
               "excludeFromBinder": true
             }
@@ -1579,12 +1593,15 @@
               "card_type": "memorabilia",
               "orientation_front": "portrait",
               "orientation_back": "portrait",
-              "image_front": "",
-              "image_back": "",
+              "image_front": "img/cards/ML66/2013-14-In-The-Game-Decades-1990s---Game-Used-Jerseys-Black-M-22-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2013-14-In-The-Game-Decades-1990s---Game-Used-Jerseys-Black-M-22-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "variant_note": "PR84",
-              "inCollection": false,
+              "inCollection": true,
+              "price": 22.5,
+              "price_type": "bulk",
+              "price_bulk": 270,
               "isMemorabilia": true,
               "excludeFromBinder": true
             }
@@ -2062,7 +2079,10 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "variant_note": "with Jaromir Jagr",
-              "inCollection": false,
+              "inCollection": true,
+              "price": 22.5,
+              "price_type": "bulk",
+              "price_bulk": 270,
               "isMemorabilia": true,
               "excludeFromBinder": true
             }
@@ -2080,12 +2100,15 @@
               "card_type": "memorabilia",
               "orientation_front": "portrait",
               "orientation_back": "portrait",
-              "image_front": "",
-              "image_back": "",
+              "image_front": "img/cards/ML66/2013-14-Upper-Deck-Artifacts---Jersey-Jersey-Silver-54-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2013-14-Upper-Deck-Artifacts---Jersey-Jersey-Silver-54-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "serial_total": 125,
-              "inCollection": false,
+              "inCollection": true,
+              "price": 22.5,
+              "price_type": "bulk",
+              "price_bulk": 270,
               "isMemorabilia": true,
               "excludeFromBinder": true
             }
@@ -2363,7 +2386,10 @@
               "team": "Pittsburgh Penguins",
               "variant_note": "with Nathan MacKinnon",
               "serial_total": 1,
-              "inCollection": false,
+              "inCollection": true,
+              "price": 22.5,
+              "price_type": "bulk",
+              "price_bulk": 270,
               "excludeFromBinder": true,
               "isTooThickForBinder": true,
               "isMemorabilia": true
@@ -2787,11 +2813,15 @@
               "card_type": "memorabilia",
               "orientation_front": "landscape",
               "orientation_back": "landscape",
-              "image_front": "",
-              "image_back": "",
+              "image_front": "img/cards/ML66/2014-15-SP-Game-Used---Career-Legacy-Jerseys-CL-ML-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2014-15-SP-Game-Used---Career-Legacy-Jerseys-CL-ML-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false,
+              "variant_note": "NHL All-Star jersey (North America, 2001 or 2002) + Penguins yellow",
+              "inCollection": true,
+              "price": 22.5,
+              "price_type": "bulk",
+              "price_bulk": 270,
               "isMemorabilia": true,
               "excludeFromBinder": true
             }
@@ -4408,7 +4438,8 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "inCollection": false,
-              "excludeFromBinder": true
+              "excludeFromBinder": true,
+              "isTooThickForBinder": true
             }
           ]
         },
@@ -4974,7 +5005,7 @@
               "image_back": "img/cards/ML66/2017-18-Upper-Deck---Mastery-Achievements-M-E-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "excludeFromBinder": true,
+              "excludeFromBinder": false,
               "inCollection": true,
               "price": 6.28,
               "price_type": "bulk",
@@ -6555,8 +6586,7 @@
               "image_back": "img/cards/ML66/2020-21-Upper-Deck-Synergy---Red-70-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": true,
-              "price": 2.40
+              "inCollection": false
             }
           ]
         },
@@ -6575,7 +6605,8 @@
               "image_back": "img/cards/ML66/2020-21-Upper-Deck-Synergy---Red-Bounty-70-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 2.40
             }
           ]
         },
@@ -7517,7 +7548,9 @@
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
           "serial_total": 149,
-          "inCollection": true
+          "inCollection": true,
+          "excludeFromBinder": true,
+          "isTooThickForBinder": true
         }
       ],
       "subsets": [
@@ -7871,7 +7904,8 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "inCollection": false,
-              "excludeFromBinder": true
+              "excludeFromBinder": true,
+              "isTooThickForBinder": true
             }
           ]
         },
@@ -8751,7 +8785,7 @@
           "team": "Pittsburgh Penguins",
           "inCollection": true,
           "price": 20.5,
-          "excludeFromBinder": false,
+          "excludeFromBinder": true,
           "isTooThickForBinder": true
         }
       ],
@@ -10315,7 +10349,9 @@
           "image_back": "img/cards/ML66/2017-18-SPx-21-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": false,
+          "excludeFromBinder": true,
+          "isTooThickForBinder": true
         }
       ],
       "subsets": [
@@ -10336,7 +10372,9 @@
               "team": "Pittsburgh Penguins",
               "serial_total": 66,
               "inCollection": true,
-              "price": 23
+              "price": 23,
+              "excludeFromBinder": true,
+              "isTooThickForBinder": true
             }
           ]
         }
