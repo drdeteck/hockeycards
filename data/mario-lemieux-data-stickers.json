@@ -743,8 +743,8 @@
                     "tcdb_href": "",
                     "team": "Pittsburgh Penguins",
                     "card_type": "sticker",
-                    "inCollection": false,
-                    "price": 1.5
+                    "inCollection": true,
+                    "price": 1.35
                 },
                 {
                     "id": "ml-sticker-1990-91-panini-stickers-326",

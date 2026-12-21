@@ -11274,7 +11274,8 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "variant_note": "Gold",
-              "inCollection": false
+              "inCollection": true,
+              "price": 2.32
             },
             {
               "id": "ml-1997-98-pinnacle-giant-eagle-marios-moments-gold-2",
@@ -11298,7 +11299,8 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "variant_note": "Gold",
-              "inCollection": false
+              "inCollection": true,
+              "price": 2.32
             },
             {
               "id": "ml-1997-98-pinnacle-giant-eagle-marios-moments-gold-4",
@@ -11347,7 +11349,8 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "variant_note": "Gold",
-              "inCollection": false
+              "inCollection": true,
+              "price": 2.32
             },
             {
               "id": "ml-1997-98-pinnacle-giant-eagle-marios-moments-gold-8",
@@ -11359,7 +11362,8 @@
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "variant_note": "Gold",
-              "inCollection": false
+              "inCollection": true,
+              "price": 2.32
             },
             {
               "id": "ml-1997-98-pinnacle-giant-eagle-marios-moments-gold-9",
