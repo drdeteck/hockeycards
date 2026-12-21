@@ -9002,6 +9002,30 @@
         }
       ]
     },
+    "2024-25-leaf-anime-nation-series-2": {
+      "set_key": "2024-25-leaf-anime-nation-series-2",
+      "set_name": "Leaf Anime Nation Series 2",
+      "set_year_label": "2024-25",
+      "set_year_start": 2024,
+      "set_year_end": 2025,
+      "set_display_name": "2024-25 Leaf Anime Nation Series 2",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2024-25-leaf-anime-nation-series-2-an2b-12",
+          "base_number": "AN2B-12",
+          "serial_total": 99,
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2024-25-Leaf-Anime-Nation-Series-2-AN2B-12-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2024-25-Leaf-Anime-Nation-Series-2-AN2B-12-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        }
+      ],
+      "subsets": []
+    },
     "2024-25-parkhurst-champions": {
       "set_key": "2024-25-parkhurst-champions",
       "set_name": "Parkhurst Champions",
@@ -9093,6 +9117,25 @@
               "inCollection": false
             }
           ]
+        },
+        {
+          "set_key": "2024-25-spx-holod-hardware-silver",
+          "set_name": "Holo'd Hardware Silver",
+          "set_display_name": "2024-25 SPx - Holo'd Hardware Silver",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2024-25-spx-holod-hardware-silver-hh-ml",
+              "base_number": "HH-ML",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2024-25-SPx---Holod-Hardware-Silver-HH-ML-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2024-25-SPx---Holod-Hardware-Silver-HH-ML-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
         }
       ]
     },
@@ -9172,7 +9215,28 @@
           "isTooThickForBinder": true
         }
       ],
-      "subsets": []
+      "subsets": [
+        {
+          "set_key": "2024-25-upper-deck-the-cup-elegant-etchings",
+          "set_name": "Elegant Etchings",
+          "set_display_name": "2024-25 Upper Deck The Cup - Elegant Etchings",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2024-25-upper-deck-the-cup-elegant-etchings-el-ml",
+              "base_number": "EL-ML",
+              "serial_total": 199,
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2024-25-Upper-Deck-The-Cup---Elegant-Etchings-EL-ML-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2024-25-Upper-Deck-The-Cup---Elegant-Etchings-EL-ML-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        }
+      ]
     },
     "2024-25-sp-authentic": {
       "set_key": "2024-25-sp-authentic",
@@ -9552,6 +9616,51 @@
         }
       ]
     },
+    "2024-25-upper-deck-ultimate-collection": {
+      "set_key": "2024-25-upper-deck-ultimate-collection",
+      "set_name": "Upper Deck Ultimate Collection",
+      "set_year_label": "2024-25",
+      "set_year_start": 2024,
+      "set_year_end": 2025,
+      "set_display_name": "2024-25 Upper Deck Ultimate Collection",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2024-25-upper-deck-ultimate-collection-90",
+          "base_number": "90",
+          "serial_total": 149,
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2024-25-Upper-Deck-Ultimate-Collection-90-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2024-25-Upper-Deck-Ultimate-Collection-90-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        }
+      ],
+      "subsets": [
+        {
+          "set_key": "2024-25-upper-deck-ultimate-collection-gold",
+          "set_name": "Gold",
+          "set_display_name": "2024-25 Upper Deck Ultimate Collection - Gold",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2024-25-upper-deck-ultimate-collection-gold-90",
+              "base_number": "90",
+              "serial_total": 99,
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2024-25-Upper-Deck-Ultimate-Collection---Gold-90-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2024-25-Upper-Deck-Ultimate-Collection---Gold-90-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        }
+      ]
+    },
     "2024-25-upper-deck-national-hockey-card-day": {
       "set_key": "2024-25-upper-deck-national-hockey-card-day",
       "set_name": "Upper Deck National Hockey Card Day",
@@ -9672,6 +9781,26 @@
               "serial_total": 375,
               "inCollection": true,
               "price": 8.00
+            }
+          ]
+        },
+        {
+          "set_key": "2025-26-upper-deck-stature-red",
+          "set_name": "Red",
+          "set_display_name": "2025-26 Upper Deck Stature - Red",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2025-26-upper-deck-stature-red-52",
+              "base_number": "52",
+              "serial_total": 249,
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2025-26-Upper-Deck-Stature---Red-52-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2025-26-Upper-Deck-Stature---Red-52-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
             }
           ]
         }
