@@ -6705,6 +6705,25 @@
           ]
         },
         {
+          "set_key": "2021-22-fleer-ultra-meteor-shower",
+          "set_name": "Meteor Shower",
+          "set_display_name": "2021-22 Fleer Ultra - Meteor Shower",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2021-22-fleer-ultra-meteor-shower-st-19",
+              "base_number": "ST-19",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2021-22-Fleer-Ultra---Meteor-Shower-ST-19-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2021-22-Fleer-Ultra---Meteor-Shower-ST-19-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        },
+        {
           "set_key": "2021-22-fleer-ultra-scoring-kings",
           "set_name": "Scoring Kings",
           "set_display_name": "2021-22 Fleer Ultra - Scoring Kings",
@@ -6873,6 +6892,37 @@
         }
       ]
     },
+    "2021-22-upper-deck-ovation": {
+      "set_key": "2021-22-upper-deck-ovation",
+      "set_name": "Upper Deck Ovation",
+      "set_year_label": "2021-22",
+      "set_year_start": 2021,
+      "set_year_end": 2022,
+      "set_display_name": "2021-22 Upper Deck Ovation",
+      "set_tcdb_href": "",
+      "cards": [],
+      "subsets": [
+        {
+          "set_key": "2021-22-upper-deck-ovation-superstar-theater",
+          "set_name": "Superstar Theater",
+          "set_display_name": "2021-22 Upper Deck Ovation - Superstar Theater",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2021-22-upper-deck-ovation-superstar-theater-st-1",
+              "base_number": "ST-1",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2021-22-Upper-Deck-Ovation---Superstar-Theater-ST-1-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2021-22-Upper-Deck-Ovation---Superstar-Theater-ST-1-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        }
+      ]
+    },
     "2021-22-upper-deck-stature": {
       "set_key": "2021-22-upper-deck-stature",
       "set_name": "Upper Deck Stature",
@@ -6897,6 +6947,26 @@
       ],
       "subsets": [
         {
+          "set_key": "2021-22-upper-deck-stature-design-variation",
+          "set_name": "Design Variation",
+          "set_display_name": "2021-22 Upper Deck Stature - Design Variation",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2021-22-upper-deck-stature-design-variation-71",
+              "base_number": "71",
+              "serial_total": 65,
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2021-22-Upper-Deck-Stature---Design-Variation-71-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2021-22-Upper-Deck-Stature---Design-Variation-71-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        },
+        {
           "set_key": "2021-22-upper-deck-stature-green",
           "set_name": "Green",
           "set_display_name": "2021-22 Upper Deck Stature - Green",
@@ -6909,6 +6979,26 @@
               "orientation_back": "portrait",
               "image_front": "img/cards/ML66/2021-22-Upper-Deck-Stature---Green-71-Mario-LemieuxFr.jpg",
               "image_back": "img/cards/ML66/2021-22-Upper-Deck-Stature---Green-71-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        },
+        {
+          "set_key": "2021-22-upper-deck-stature-red",
+          "set_name": "Red",
+          "set_display_name": "2021-22 Upper Deck Stature - Red",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2021-22-upper-deck-stature-red-71",
+              "base_number": "71",
+              "serial_total": 75,
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2021-22-Upper-Deck-Stature---Red-71-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2021-22-Upper-Deck-Stature---Red-71-Mario-LemieuxBk.jpg",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "inCollection": false
@@ -7001,6 +7091,30 @@
         }
       ]
     },
+    "2021-22-upper-deck-ultimate-collection": {
+      "set_key": "2021-22-upper-deck-ultimate-collection",
+      "set_name": "Upper Deck Ultimate Collection",
+      "set_year_label": "2021-22",
+      "set_year_start": 2021,
+      "set_year_end": 2022,
+      "set_display_name": "2021-22 Upper Deck Ultimate Collection",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2021-22-upper-deck-ultimate-collection-100",
+          "base_number": "100",
+          "serial_total": 149,
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "img/cards/ML66/2021-22-Upper-Deck-Ultimate-Collection-100-Mario-LemieuxFr.jpg",
+          "image_back": "img/cards/ML66/2021-22-Upper-Deck-Ultimate-Collection-100-Mario-LemieuxBk.jpg",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        }
+      ],
+      "subsets": []
+    },
     "2021-22-upper-deck-national-hockey-card-day-canada": {
       "set_key": "2021-22-upper-deck-national-hockey-card-day-canada",
       "set_name": "Upper Deck National Hockey Card Day Canada",
@@ -7020,6 +7134,37 @@
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
           "inCollection": true
+        }
+      ]
+    },
+    "2022-23-fleer-ultra": {
+      "set_key": "2022-23-fleer-ultra",
+      "set_name": "Fleer Ultra",
+      "set_year_label": "2022-23",
+      "set_year_start": 2022,
+      "set_year_end": 2023,
+      "set_display_name": "2022-23 Fleer Ultra",
+      "set_tcdb_href": "",
+      "cards": [],
+      "subsets": [
+        {
+          "set_key": "2022-23-fleer-ultra-scoring-kings",
+          "set_name": "Scoring Kings",
+          "set_display_name": "2022-23 Fleer Ultra - Scoring Kings",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2022-23-fleer-ultra-scoring-kings-sk-16",
+              "base_number": "SK-16",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2022-23-Fleer-Ultra---Scoring-Kings-SK-16-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2022-23-Fleer-Ultra---Scoring-Kings-SK-16-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
         }
       ]
     },
@@ -7046,6 +7191,25 @@
         }
       ],
       "subsets": [
+        {
+          "set_key": "2022-23-parkhurst-champions-all-star-legends",
+          "set_name": "All Star Legends",
+          "set_display_name": "2022-23 Parkhurst Champions - All Star Legends",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2022-23-parkhurst-champions-all-star-legends-as-4",
+              "base_number": "AS-4",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2022-23-Parkhurst-Champions---All-Star-Legends-AS-4-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2022-23-Parkhurst-Champions---All-Star-Legends-AS-4-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        },
         {
           "set_key": "2022-23-parkhurst-champions-silver",
           "set_name": "Silver",
@@ -7193,6 +7357,56 @@
         }
       ]
     },
+    "2022-23-upper-deck": {
+      "set_key": "2022-23-upper-deck",
+      "set_name": "Upper Deck",
+      "set_year_label": "2022-23",
+      "set_year_start": 2022,
+      "set_year_end": 2023,
+      "set_display_name": "2022-23 Upper Deck",
+      "set_tcdb_href": "",
+      "cards": [],
+      "subsets": [
+        {
+          "set_key": "2022-23-upper-deck-ud-canvas-black-and-white",
+          "set_name": "UD Canvas Black and White",
+          "set_display_name": "2022-23 Upper Deck - UD Canvas Black and White",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2022-23-upper-deck-ud-canvas-black-and-white-c399",
+              "base_number": "C399",
+              "orientation_front": "landscape",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2022-23-Upper-Deck---UD-Canvas-Black-White-C399-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2022-23-Upper-Deck---UD-Canvas-Black-White-C399-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        },
+        {
+          "set_key": "2022-23-upper-deck-ud-canvas",
+          "set_name": "UD Canvas",
+          "set_display_name": "2022-23 Upper Deck - UD Canvas",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2022-23-upper-deck-ud-canvas-c399",
+              "base_number": "C399",
+              "orientation_front": "landscape",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2022-23-Upper-Deck---UD-Canvas-C399-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2022-23-Upper-Deck---UD-Canvas-C399-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        }
+      ]
+    },
     "2022-23-upper-deck-black-diamond": {
       "set_key": "2022-23-upper-deck-black-diamond",
       "set_name": "Upper Deck Black Diamond",
@@ -7247,6 +7461,37 @@
         }
       ]
     },
+    "2022-23-upper-deck-credentials": {
+      "set_key": "2022-23-upper-deck-credentials",
+      "set_name": "Upper Deck Credentials",
+      "set_year_label": "2022-23",
+      "set_year_start": 2022,
+      "set_year_end": 2023,
+      "set_display_name": "2022-23 Upper Deck Credentials",
+      "set_tcdb_href": "",
+      "cards": [],
+      "subsets": [
+        {
+          "set_key": "2022-23-upper-deck-credentials-pro-visions-retro",
+          "set_name": "Pro Visions Retro",
+          "set_display_name": "2022-23 Upper Deck Credentials - Pro Visions Retro",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2022-23-upper-deck-credentials-pro-visions-retro-nno",
+              "base_number": "NNO",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2022-23-Upper-Deck-Credentials---Pro-Visions-Retro-NNO-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2022-23-Upper-Deck-Credentials---Pro-Visions-Retro-NNO-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        }
+      ]
+    },
     "2022-23-upper-deck-ice": {
       "set_key": "2022-23-upper-deck-ice",
       "set_name": "Upper Deck Ice",
@@ -7274,6 +7519,37 @@
               "team": "Pittsburgh Penguins",
               "inCollection": true,
               "price": 21.0
+            }
+          ]
+        }
+      ]
+    },
+    "2022-23-upper-deck-ovation": {
+      "set_key": "2022-23-upper-deck-ovation",
+      "set_name": "Upper Deck Ovation",
+      "set_year_label": "2022-23",
+      "set_year_start": 2022,
+      "set_year_end": 2023,
+      "set_display_name": "2022-23 Upper Deck Ovation",
+      "set_tcdb_href": "",
+      "cards": [],
+      "subsets": [
+        {
+          "set_key": "2022-23-upper-deck-ovation-bravo",
+          "set_name": "Bravo!",
+          "set_display_name": "2022-23 Upper Deck Ovation - Bravo!",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2022-23-upper-deck-ovation-bravo-b-3",
+              "base_number": "B-3",
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2022-23-Upper-Deck-Ovation---Bravo-B-3-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2022-23-Upper-Deck-Ovation---Bravo-B-3-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
             }
           ]
         }
@@ -7494,6 +7770,27 @@
               "price": 8.5
             }
           ]
+        },
+        {
+          "set_key": "2022-23-upper-deck-synergy-synergistic-duos-star-legend-gold",
+          "set_name": "Synergistic Duos Star-Legend Gold",
+          "set_display_name": "2022-23 Upper Deck Synergy - Synergistic Duos Star-Legend Gold",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2022-23-upper-deck-synergy-synergistic-duos-star-legend-gold-sd-17",
+              "base_number": "SD-17",
+              "serial_total": 99,
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2022-23-Upper-Deck-Synergy---Synergistic-Duos-Star-Legend-Gold-SD-17-Sidney-Crosby-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2022-23-Upper-Deck-Synergy---Synergistic-Duos-Star-Legend-Gold-SD-17-Sidney-Crosby-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "variant_note": "with Sidney Crosby",
+              "inCollection": false
+            }
+          ]
         }
       ]
     },
@@ -7707,6 +8004,26 @@
               "team": "Pittsburgh Penguins",
               "inCollection": true,
               "price": 6.49
+            }
+          ]
+        },
+        {
+          "set_key": "2023-24-skybox-metal-universe-soul-of-the-game-gold",
+          "set_name": "Soul of the Game Gold",
+          "set_display_name": "2023-24 SkyBox Metal Universe - Soul of the Game Gold",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2023-24-skybox-metal-universe-soul-of-the-game-gold-34",
+              "base_number": "34",
+              "serial_total": 99,
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "img/cards/ML66/2023-24-SkyBox-Metal-Universe---Soul-of-the-Game-Gold-34-Mario-LemieuxFr.jpg",
+              "image_back": "img/cards/ML66/2023-24-SkyBox-Metal-Universe---Soul-of-the-Game-Gold-34-Mario-LemieuxBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
             }
           ]
         }
@@ -7981,6 +8298,27 @@
               "isTooThickForBinder": true,
               "price": 16.17,
               "serial_total": 99
+            }
+          ]
+        },
+        {
+          "set_key": "2023-24-upper-deck-black-diamond-exquisite-collection-tandems-gold",
+          "set_name": "Exquisite Collection Tandems Gold",
+          "set_display_name": "2023-24 Upper Deck Black Diamond - Exquisite Collection Tandems Gold",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2023-24-upper-deck-black-diamond-exquisite-collection-tandems-gold-et-lj",
+              "base_number": "ET-LJ",
+              "serial_total": 99,
+              "orientation_front": "landscape",
+              "orientation_back": "landscape",
+              "image_front": "img/cards/ML66/2023-24-Upper-Deck-Black-Diamond---Exquisite-Collection-Tandems-Gold-ET-LJ-Mario-Lemieux-Jaromir-JagrFr.jpg",
+              "image_back": "img/cards/ML66/2023-24-Upper-Deck-Black-Diamond---Exquisite-Collection-Tandems-Gold-ET-LJ-Mario-Lemieux-Jaromir-JagrBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "variant_note": "with Jaromir Jagr",
+              "inCollection": false
             }
           ]
         }
@@ -8611,6 +8949,51 @@
               "orientation_back": "landscape",
               "image_front": "img/cards/ML66/2023-24-Upper-Deck-Trilogy---Trivium-TR-11-Ron-Francis--Mario-Lemieux--Jaromir-JagrFr.jpg",
               "image_back": "img/cards/ML66/2023-24-Upper-Deck-Trilogy---Trivium-TR-11-Ron-Francis--Mario-Lemieux--Jaromir-JagrBk.jpg",
+              "tcdb_href": "",
+              "team": "Pittsburgh Penguins",
+              "inCollection": false
+            }
+          ]
+        }
+      ]
+    },
+    "2023-24-upper-deck-ultimate-collection": {
+      "set_key": "2023-24-upper-deck-ultimate-collection",
+      "set_name": "Upper Deck Ultimate Collection",
+      "set_year_label": "2023-24",
+      "set_year_start": 2023,
+      "set_year_end": 2024,
+      "set_display_name": "2023-24 Upper Deck Ultimate Collection",
+      "set_tcdb_href": "",
+      "cards": [
+        {
+          "id": "ml-2023-24-upper-deck-ultimate-collection-78",
+          "base_number": "78",
+          "serial_total": 149,
+          "orientation_front": "portrait",
+          "orientation_back": "portrait",
+          "image_front": "",
+          "image_back": "",
+          "tcdb_href": "",
+          "team": "Pittsburgh Penguins",
+          "inCollection": false
+        }
+      ],
+      "subsets": [
+        {
+          "set_key": "2023-24-upper-deck-ultimate-collection-blue",
+          "set_name": "Blue",
+          "set_display_name": "2023-24 Upper Deck Ultimate Collection - Blue",
+          "set_tcdb_href": "",
+          "cards": [
+            {
+              "id": "ml-2023-24-upper-deck-ultimate-collection-blue-78",
+              "base_number": "78",
+              "serial_total": 99,
+              "orientation_front": "portrait",
+              "orientation_back": "portrait",
+              "image_front": "",
+              "image_back": "",
               "tcdb_href": "",
               "team": "Pittsburgh Penguins",
               "inCollection": false
