@@ -3784,7 +3784,8 @@
           "image_back": "img/cards/ML66/2001-02-Topps-326-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true,
+          "price": 2.99
         },
         {
           "id": "ml-2001-02-topps-327",
@@ -3806,7 +3807,8 @@
           "image_back": "img/cards/ML66/2001-02-Topps-328-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true,
+          "price": 2.99
         },
         {
           "id": "ml-2001-02-topps-329",
@@ -3828,7 +3830,8 @@
           "image_back": "img/cards/ML66/2001-02-Topps-330-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false
+          "inCollection": true,
+          "price": 2.99
         }
       ],
       "subsets": [
