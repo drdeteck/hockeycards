@@ -10163,7 +10163,8 @@
           "image_back": "img/cards/ML66/2010-11-SPx-113-Mario-LemieuxBk.jpg",
           "tcdb_href": "",
           "team": "Pittsburgh Penguins",
-          "inCollection": false,
+          "inCollection": true,
+          "price": 5.16,
           "serial_total": 999
         }
       ]
