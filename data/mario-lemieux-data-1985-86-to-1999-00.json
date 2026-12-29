@@ -5274,7 +5274,10 @@
               "is_image_placeholder": true,
               "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/48507/cid/1593946/1994-95-Stadium-Club-1-Mario-Lemieux",
               "team": "Pittsburgh Penguins",
-              "inCollection": false
+              "inCollection": true,
+              "price": 64.73,
+              "price_type": "bulk",
+              "price_bulk": 117.73
             }
           ]
         },
@@ -5317,8 +5320,10 @@
               "is_image_placeholder": true,
               "tcdb_href": "https://www.tcdb.com/ViewCard.cfm/sid/48509/cid/1594284/1994-95-Stadium-Club-60-Mario-Lemieux",
               "team": "Pittsburgh Penguins",
-              "inCollection": false,
-              "price": 45
+              "inCollection": true,
+              "price": 28.77,
+              "price_type": "bulk",
+              "price_bulk": 117.73
             }
           ]
         }
